@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "cities": [
   {
    "slug": "miami",
@@ -7,11 +7,11 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 96,
+   "score": 97,
    "rings": 7,
    "state": "open",
-   "slope": 0.64,
-   "note": "American family-office winter headquarters.",
+   "slope": -0.26,
+   "note": "Art Basel week. Miami becomes America's capital for six days.",
    "year": [
     72,
     70,
@@ -66,80 +66,16 @@
    ]
   },
   {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
-   "tier": 2,
-   "lat": 24.4539,
-   "lon": 54.3773,
-   "score": 87,
-   "rings": 7,
-   "state": "open",
-   "slope": 0.38,
-   "note": "Building. Sovereign funds set the year's posture.",
-   "year": [
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    50,
-    88
-   ],
-   "photos": [
-    {
-     "url": "/img/abu-dhabi/0.webp",
-     "credit": "Cesar I. Martins from Jundiai, Brazil",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
-    },
-    {
-     "url": "/img/abu-dhabi/1.webp",
-     "credit": "Anthony Alessio Tralongo",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
-    },
-    {
-     "url": "/img/abu-dhabi/2.webp",
-     "credit": "Planet Labs, Inc.",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
-    },
-    {
-     "url": "/img/abu-dhabi/3.webp",
-     "credit": "JiteshJagadish",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
-    },
-    {
-     "url": "/img/abu-dhabi/4.webp",
-     "credit": "TravelPhotosNL",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
-    },
-    {
-     "url": "/img/abu-dhabi/5.webp",
-     "credit": "Cesar I. Martins",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
-    }
-   ]
-  },
-  {
    "slug": "st-barths",
    "name": "St. Barths",
    "tier": 2,
    "lat": 17.9,
    "lon": -62.8333,
-   "score": 85,
+   "score": 88,
    "rings": 7,
    "state": "open",
-   "slope": 0.88,
-   "note": "The Caribbean transition. Where the year is decided before it starts.",
+   "slope": 0.06,
+   "note": "Arrivals begin the 26th. The harbour fills in four days.",
    "year": [
     94,
     35,
@@ -194,16 +130,80 @@
    ]
   },
   {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "tier": 2,
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "score": 86,
+   "rings": 7,
+   "state": "open",
+   "slope": -0.74,
+   "note": "Season finale. The hospitality suites are the actual event.",
+   "year": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    50,
+    88
+   ],
+   "photos": [
+    {
+     "url": "/img/abu-dhabi/0.webp",
+     "credit": "Cesar I. Martins from Jundiai, Brazil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+    },
+    {
+     "url": "/img/abu-dhabi/1.webp",
+     "credit": "Anthony Alessio Tralongo",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+    },
+    {
+     "url": "/img/abu-dhabi/2.webp",
+     "credit": "Planet Labs, Inc.",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+    },
+    {
+     "url": "/img/abu-dhabi/3.webp",
+     "credit": "JiteshJagadish",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
+    },
+    {
+     "url": "/img/abu-dhabi/4.webp",
+     "credit": "TravelPhotosNL",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+    },
+    {
+     "url": "/img/abu-dhabi/5.webp",
+     "credit": "Cesar I. Martins",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
+    }
+   ]
+  },
+  {
    "slug": "aspen",
    "name": "Aspen",
    "tier": 2,
    "lat": 39.1911,
    "lon": -106.8175,
-   "score": 77,
+   "score": 80,
    "rings": 6,
    "state": "open",
-   "slope": 0.8,
-   "note": "American capital migrates. Snow replaces yachts.",
+   "slope": -0.14,
+   "note": "Holiday weeks. Booked eighteen months out.",
    "year": [
     66,
     88,
@@ -260,8 +260,8 @@
    "score": 74,
    "rings": 6,
    "state": "open",
-   "slope": 0.06,
-   "note": "Season opens. The Gulf reloads.",
+   "slope": -0.04,
+   "note": "Sovereign capital active through the F1 close in Abu Dhabi.",
    "year": [
     70,
     70,
@@ -315,11 +315,11 @@
    "tier": 2,
    "lat": 46.4725,
    "lon": 7.2861,
-   "score": 72,
+   "score": 74,
    "rings": 6,
    "state": "open",
-   "slope": 0.74,
-   "note": "The most closed guest list in the Alps.",
+   "slope": -0.02,
+   "note": "Holiday weeks. Entry is inherited, not booked.",
    "year": [
     72,
     62,
@@ -374,80 +374,16 @@
    ]
   },
   {
-   "slug": "palm-beach",
-   "name": "Palm Beach",
-   "tier": 2,
-   "lat": 26.7056,
-   "lon": -80.0364,
-   "score": 66,
-   "rings": 5,
-   "state": "open",
-   "slope": 0.06,
-   "note": "Season reopening ahead of the holidays.",
-   "year": [
-    78,
-    86,
-    90,
-    60,
-    20,
-    20,
-    20,
-    20,
-    20,
-    20,
-    60,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/palm-beach/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3092107/free-photo-image-america-breakers-luxury-beachfront-resort"
-    },
-    {
-     "url": "/img/palm-beach/1.webp",
-     "credit": "libraryofcongress",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/6294051/the-breakers-hotel-south-county-road-palm-beach-palm-beach-county"
-    },
-    {
-     "url": "/img/palm-beach/2.webp",
-     "credit": "Michael Kagdis",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=42147898"
-    },
-    {
-     "url": "/img/palm-beach/3.webp",
-     "credit": "Volkan Yuksel",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=26549189"
-    },
-    {
-     "url": "/img/palm-beach/4.webp",
-     "credit": "User:MVASCO",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=84644819"
-    },
-    {
-     "url": "/img/palm-beach/5.webp",
-     "credit": "P. Valdés",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
-    }
-   ]
-  },
-  {
    "slug": "courchevel",
    "name": "Courchevel",
    "tier": 2,
    "lat": 45.4154,
    "lon": 6.6345,
-   "score": 66,
+   "score": 68,
    "rings": 5,
    "state": "open",
-   "slope": 0.68,
-   "note": "The altiport is the guest list.",
+   "slope": 0.02,
+   "note": "Season opening.",
    "year": [
     70,
     66,
@@ -502,6 +438,70 @@
    ]
   },
   {
+   "slug": "palm-beach",
+   "name": "Palm Beach",
+   "tier": 2,
+   "lat": 26.7056,
+   "lon": -80.0364,
+   "score": 66,
+   "rings": 5,
+   "state": "open",
+   "slope": 0.12,
+   "note": "Holiday residency.",
+   "year": [
+    78,
+    86,
+    90,
+    60,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    60,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/palm-beach/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3092107/free-photo-image-america-breakers-luxury-beachfront-resort"
+    },
+    {
+     "url": "/img/palm-beach/1.webp",
+     "credit": "libraryofcongress",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/6294051/the-breakers-hotel-south-county-road-palm-beach-palm-beach-county"
+    },
+    {
+     "url": "/img/palm-beach/2.webp",
+     "credit": "Michael Kagdis",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=42147898"
+    },
+    {
+     "url": "/img/palm-beach/3.webp",
+     "credit": "Volkan Yuksel",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=26549189"
+    },
+    {
+     "url": "/img/palm-beach/4.webp",
+     "credit": "User:MVASCO",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=84644819"
+    },
+    {
+     "url": "/img/palm-beach/5.webp",
+     "credit": "P. Valdés",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
+    }
+   ]
+  },
+  {
    "slug": "jackson-hole",
    "name": "Jackson Hole",
    "tier": 2,
@@ -510,8 +510,8 @@
    "score": 64,
    "rings": 5,
    "state": "open",
-   "slope": 0.66,
-   "note": "Two different crowds, one valley.",
+   "slope": -0.66,
+   "note": "Holiday weeks.",
    "year": [
     0,
     0,
@@ -571,11 +571,11 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 58,
+   "score": 61,
    "rings": 5,
    "state": "opening",
-   "slope": 0.6,
-   "note": "European aristocracy, Swiss banking, German industrial families.",
+   "slope": 0.26,
+   "note": "Season opening. Families arrive before the fireworks.",
    "year": [
     86,
     78,
@@ -637,9 +637,9 @@
    "lon": -114.3517,
    "score": 44,
    "rings": 4,
-   "state": "opening",
-   "slope": 0.45,
-   "note": "Probably the highest concentration of billionaire decision-makers on Earth.",
+   "state": "quiet",
+   "slope": -0.45,
+   "note": "Holiday residency, no conference.",
    "year": [
     0,
     0,
@@ -758,143 +758,15 @@
    ]
   },
   {
-   "slug": "geneva",
-   "name": "Geneva",
-   "tier": 1,
-   "lat": 46.2044,
-   "lon": 6.1432,
-   "score": 37,
-   "rings": 3,
-   "state": "flat",
-   "slope": -0.36,
-   "note": "Autumn sales. Geneva is loud for four days a year and this is two of them.",
-   "year": [
-    36,
-    36,
-    36,
-    36,
-    70,
-    36,
-    36,
-    36,
-    36,
-    36,
-    72,
-    36
-   ],
-   "photos": [
-    {
-     "url": "/img/geneva/0.webp",
-     "credit": "Choinowski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=145193330"
-    },
-    {
-     "url": "/img/geneva/1.webp",
-     "credit": "Spinarak",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=136412727"
-    },
-    {
-     "url": "/img/geneva/2.webp",
-     "credit": "John Samuel",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=100139654"
-    },
-    {
-     "url": "/img/geneva/3.webp",
-     "credit": "John Samuel",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=71764333"
-    },
-    {
-     "url": "/img/geneva/4.webp",
-     "credit": "Philippe Wagneur, Natural History Museum of Geneva (MHNG)",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=62071062"
-    },
-    {
-     "url": "/img/geneva/5.webp",
-     "credit": "Boschtjan",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=5673422"
-    }
-   ]
-  },
-  {
-   "slug": "new-york",
-   "name": "New York",
-   "tier": 1,
-   "lat": 40.7128,
-   "lon": -74.006,
-   "score": 36,
-   "rings": 3,
-   "state": "flat",
-   "slope": -0.61,
-   "note": "Autumn auctions. The largest private dinners of the American year.",
-   "year": [
-    34,
-    34,
-    34,
-    34,
-    78,
-    34,
-    34,
-    34,
-    70,
-    34,
-    95,
-    34
-   ],
-   "photos": [
-    {
-     "url": "/img/new-york/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3283573/free-photo-image-new-york-skyline-city"
-    },
-    {
-     "url": "/img/new-york/1.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/5966369/photo-image-cloud-public-domain-nature"
-    },
-    {
-     "url": "/img/new-york/2.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/5942628/free-public-domain-cc0-photo"
-    },
-    {
-     "url": "/img/new-york/3.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3094356/free-photo-image-new-york-911-aerial-view"
-    },
-    {
-     "url": "/img/new-york/4.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/421944/free-photo-image-skyline-new-york-architecture"
-    },
-    {
-     "url": "/img/new-york/5.webp",
-     "credit": "libraryofcongress",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/6296543/image-building-water-city"
-    }
-   ]
-  },
-  {
    "slug": "paris",
    "name": "Paris",
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 36,
+   "score": 37,
    "rings": 3,
-   "state": "dispersing",
-   "slope": 0.0,
+   "state": "flat",
+   "slope": 0.32,
    "note": "Luxury. Fashion. The LVMH ecosystem.",
    "year": [
     68,
@@ -950,6 +822,134 @@
    ]
   },
   {
+   "slug": "geneva",
+   "name": "Geneva",
+   "tier": 1,
+   "lat": 46.2044,
+   "lon": 6.1432,
+   "score": 36,
+   "rings": 3,
+   "state": "dispersing",
+   "slope": 0.0,
+   "note": "Banking. Commodities. Diplomacy.",
+   "year": [
+    36,
+    36,
+    36,
+    36,
+    70,
+    36,
+    36,
+    36,
+    36,
+    36,
+    72,
+    36
+   ],
+   "photos": [
+    {
+     "url": "/img/geneva/0.webp",
+     "credit": "Choinowski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=145193330"
+    },
+    {
+     "url": "/img/geneva/1.webp",
+     "credit": "Spinarak",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=136412727"
+    },
+    {
+     "url": "/img/geneva/2.webp",
+     "credit": "John Samuel",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=100139654"
+    },
+    {
+     "url": "/img/geneva/3.webp",
+     "credit": "John Samuel",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=71764333"
+    },
+    {
+     "url": "/img/geneva/4.webp",
+     "credit": "Philippe Wagneur, Natural History Museum of Geneva (MHNG)",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=62071062"
+    },
+    {
+     "url": "/img/geneva/5.webp",
+     "credit": "Boschtjan",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=5673422"
+    }
+   ]
+  },
+  {
+   "slug": "zurich",
+   "name": "Zurich",
+   "tier": 1,
+   "lat": 47.3769,
+   "lon": 8.5417,
+   "score": 35,
+   "rings": 3,
+   "state": "flat",
+   "slope": 0.26,
+   "note": "Asset preservation.",
+   "year": [
+    60,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34
+   ],
+   "photos": [
+    {
+     "url": "/img/zurich/0.webp",
+     "credit": "Charlemagne at Dutch Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=1773146"
+    },
+    {
+     "url": "/img/zurich/1.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78876116"
+    },
+    {
+     "url": "/img/zurich/2.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78369277"
+    },
+    {
+     "url": "/img/zurich/3.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78369276"
+    },
+    {
+     "url": "/img/zurich/4.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=79549328"
+    },
+    {
+     "url": "/img/zurich/5.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=79509447"
+    }
+   ]
+  },
+  {
    "slug": "london",
    "name": "London",
    "tier": 1,
@@ -957,7 +957,7 @@
    "lon": -0.1278,
    "score": 34,
    "rings": 3,
-   "state": "dispersing",
+   "state": "flat",
    "slope": 0.0,
    "note": "Global finance. Old wealth. Sovereign capital.",
    "year": [
@@ -1010,6 +1010,70 @@
      "credit": "Ewan Munro from London, UK",
      "license": "CC BY-SA 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=24283048"
+    }
+   ]
+  },
+  {
+   "slug": "new-york",
+   "name": "New York",
+   "tier": 1,
+   "lat": 40.7128,
+   "lon": -74.006,
+   "score": 34,
+   "rings": 3,
+   "state": "dispersing",
+   "slope": 0.0,
+   "note": "Markets. Hedge funds. Media. Auctions.",
+   "year": [
+    34,
+    34,
+    34,
+    34,
+    78,
+    34,
+    34,
+    34,
+    70,
+    34,
+    95,
+    34
+   ],
+   "photos": [
+    {
+     "url": "/img/new-york/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3283573/free-photo-image-new-york-skyline-city"
+    },
+    {
+     "url": "/img/new-york/1.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/5966369/photo-image-cloud-public-domain-nature"
+    },
+    {
+     "url": "/img/new-york/2.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/5942628/free-public-domain-cc0-photo"
+    },
+    {
+     "url": "/img/new-york/3.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3094356/free-photo-image-new-york-911-aerial-view"
+    },
+    {
+     "url": "/img/new-york/4.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/421944/free-photo-image-skyline-new-york-architecture"
+    },
+    {
+     "url": "/img/new-york/5.webp",
+     "credit": "libraryofcongress",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/6296543/image-building-water-city"
     }
    ]
   },
@@ -1074,70 +1138,6 @@
      "credit": "chensiyuan",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=21856333"
-    }
-   ]
-  },
-  {
-   "slug": "zurich",
-   "name": "Zurich",
-   "tier": 1,
-   "lat": 47.3769,
-   "lon": 8.5417,
-   "score": 34,
-   "rings": 3,
-   "state": "flat",
-   "slope": 0.0,
-   "note": "Asset preservation.",
-   "year": [
-    60,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34
-   ],
-   "photos": [
-    {
-     "url": "/img/zurich/0.webp",
-     "credit": "Charlemagne at Dutch Wikipedia",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=1773146"
-    },
-    {
-     "url": "/img/zurich/1.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=78876116"
-    },
-    {
-     "url": "/img/zurich/2.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=78369277"
-    },
-    {
-     "url": "/img/zurich/3.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=78369276"
-    },
-    {
-     "url": "/img/zurich/4.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=79549328"
-    },
-    {
-     "url": "/img/zurich/5.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=79509447"
     }
    ]
   },
@@ -1392,79 +1392,15 @@
    ]
   },
   {
-   "slug": "las-vegas",
-   "name": "Las Vegas",
-   "tier": 2,
-   "lat": 36.1699,
-   "lon": -115.1398,
-   "score": 2,
-   "rings": 1,
-   "state": "quiet",
-   "slope": -0.74,
-   "note": "Night race. Suites priced as a distinct asset class.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    74,
-    0
-   ],
-   "photos": [
-    {
-     "url": "/img/las-vegas/0.webp",
-     "credit": "Clément Bardot",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=24697664"
-    },
-    {
-     "url": "/img/las-vegas/1.webp",
-     "credit": "Henning Schlottmann (User:H-stt)",
-     "license": "CC BY 1.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=17987468"
-    },
-    {
-     "url": "/img/las-vegas/2.webp",
-     "credit": "EconomicOldenburger - Alles über den Las Vegas Strip",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=42126700"
-    },
-    {
-     "url": "/img/las-vegas/3.webp",
-     "credit": "LasVegasGuy",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=61944680"
-    },
-    {
-     "url": "/img/las-vegas/4.webp",
-     "credit": "GyozaDumpling",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=100156452"
-    },
-    {
-     "url": "/img/las-vegas/5.webp",
-     "credit": "chensiyuan",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=9761332"
-    }
-   ]
-  },
-  {
    "slug": "davos",
    "name": "Davos",
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 0,
+   "score": 3,
    "rings": 1,
-   "state": "quiet",
-   "slope": 0,
+   "state": "opening",
+   "slope": 0.9,
    "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
    "year": [
     90,
@@ -2295,7 +2231,7 @@
    "lon": -97.7431,
    "score": 0,
    "rings": 1,
-   "state": "dispersing",
+   "state": "quiet",
    "slope": 0,
    "note": "The American paddock stop that turned into a capital week.",
    "year": [
@@ -2348,6 +2284,70 @@
      "credit": "Planet Labs, Inc.",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=77058455"
+    }
+   ]
+  },
+  {
+   "slug": "las-vegas",
+   "name": "Las Vegas",
+   "tier": 2,
+   "lat": 36.1699,
+   "lon": -115.1398,
+   "score": 0,
+   "rings": 1,
+   "state": "dispersing",
+   "slope": 0,
+   "note": "The newest stop and the most heavily brokered.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    74,
+    0
+   ],
+   "photos": [
+    {
+     "url": "/img/las-vegas/0.webp",
+     "credit": "Clément Bardot",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=24697664"
+    },
+    {
+     "url": "/img/las-vegas/1.webp",
+     "credit": "Henning Schlottmann (User:H-stt)",
+     "license": "CC BY 1.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=17987468"
+    },
+    {
+     "url": "/img/las-vegas/2.webp",
+     "credit": "EconomicOldenburger - Alles über den Las Vegas Strip",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=42126700"
+    },
+    {
+     "url": "/img/las-vegas/3.webp",
+     "credit": "LasVegasGuy",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=61944680"
+    },
+    {
+     "url": "/img/las-vegas/4.webp",
+     "credit": "GyozaDumpling",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=100156452"
+    },
+    {
+     "url": "/img/las-vegas/5.webp",
+     "credit": "chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=9761332"
     }
    ]
   },
@@ -2546,6 +2546,70 @@
  ],
  "wire": [
   {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "state": "quiet",
+   "was": "opening",
+   "note": "Holiday residency, no conference.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "paris",
+   "name": "Paris",
+   "state": "flat",
+   "was": "dispersing",
+   "note": "Luxury. Fashion. The LVMH ecosystem.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "geneva",
+   "name": "Geneva",
+   "state": "dispersing",
+   "was": "flat",
+   "note": "Banking. Commodities. Diplomacy.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "london",
+   "name": "London",
+   "state": "flat",
+   "was": "dispersing",
+   "note": "Global finance. Old wealth. Sovereign capital.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "new-york",
+   "name": "New York",
+   "state": "dispersing",
+   "was": "flat",
+   "note": "Markets. Hedge funds. Media. Auctions.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "davos",
+   "name": "Davos",
+   "state": "opening",
+   "was": "quiet",
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "austin",
+   "name": "Austin",
+   "state": "quiet",
+   "was": "dispersing",
+   "note": "The American paddock stop that turned into a capital week.",
+   "date": "2026-12-02"
+  },
+  {
+   "slug": "las-vegas",
+   "name": "Las Vegas",
+   "state": "dispersing",
+   "was": "quiet",
+   "note": "The newest stop and the most heavily brokered.",
+   "date": "2026-12-02"
+  },
+  {
    "slug": "jackson-hole",
    "name": "Jackson Hole",
    "state": "open",
@@ -2570,76 +2634,12 @@
    "date": "2026-11-26"
   },
   {
-   "slug": "new-york",
-   "name": "New York",
-   "state": "flat",
-   "was": "quiet",
-   "note": "Autumn auctions. The largest private dinners of the American year.",
-   "date": "2026-11-26"
-  },
-  {
    "slug": "aspen",
    "name": "Aspen",
    "state": "open",
    "was": "opening",
    "note": "American capital migrates. Snow replaces yachts.",
    "date": "2026-11-24"
-  },
-  {
-   "slug": "geneva",
-   "name": "Geneva",
-   "state": "flat",
-   "was": "quiet",
-   "note": "Autumn sales. Geneva is loud for four days a year and this is two of them.",
-   "date": "2026-11-24"
-  },
-  {
-   "slug": "st-barths",
-   "name": "St. Barths",
-   "state": "open",
-   "was": "opening",
-   "note": "The Caribbean transition. Where the year is decided before it starts.",
-   "date": "2026-11-22"
-  },
-  {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
-   "state": "open",
-   "was": "opening",
-   "note": "Building. Sovereign funds set the year's posture.",
-   "date": "2026-11-16"
-  },
-  {
-   "slug": "miami",
-   "name": "Miami",
-   "state": "open",
-   "was": "opening",
-   "note": "American family-office winter headquarters.",
-   "date": "2026-11-16"
-  },
-  {
-   "slug": "las-vegas",
-   "name": "Las Vegas",
-   "state": "quiet",
-   "was": "open",
-   "note": "Night race. Suites priced as a distinct asset class.",
-   "date": "2026-11-07"
-  },
-  {
-   "slug": "palm-beach",
-   "name": "Palm Beach",
-   "state": "open",
-   "was": "opening",
-   "note": "Season reopening ahead of the holidays.",
-   "date": "2026-11-01"
-  },
-  {
-   "slug": "monaco",
-   "name": "Monaco",
-   "state": "flat",
-   "was": "dispersing",
-   "note": "The European wealth operating system.",
-   "date": "2026-11-01"
   }
  ],
  "rooms": {
