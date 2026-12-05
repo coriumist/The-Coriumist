@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "cities": [
   {
    "slug": "miami",
@@ -130,12 +130,70 @@
    ]
   },
   {
+   "slug": "aspen",
+   "name": "Aspen",
+   "tier": 2,
+   "lat": 39.1911,
+   "lon": -106.8175,
+   "score": 78,
+   "rings": 6,
+   "state": "open",
+   "slope": -0.14,
+   "note": "Holiday weeks. Booked eighteen months out.",
+   "year": [
+    66,
+    88,
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    80
+   ],
+   "photos": [
+    {
+     "url": "/img/aspen/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/582483/carol-highsmiths-colorado-photograph"
+    },
+    {
+     "url": "/img/aspen/1.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3305487/free-photo-image-aspen-cc0-cold"
+    },
+    {
+     "url": "/img/aspen/2.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/582472/carol-highsmiths-colorado-photograph"
+    },
+    {
+     "url": "/img/aspen/3.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/433755/free-photo-image-dog-winter-animal"
+    },
+    {
+     "url": "/img/aspen/4.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434477/the-maroon-bells"
+    }
+   ]
+  },
+  {
    "slug": "abu-dhabi",
    "name": "Abu Dhabi",
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 81,
+   "score": 78,
    "rings": 6,
    "state": "open",
    "slope": -0.74,
@@ -190,122 +248,6 @@
      "credit": "Cesar I. Martins",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
-    }
-   ]
-  },
-  {
-   "slug": "aspen",
-   "name": "Aspen",
-   "tier": 2,
-   "lat": 39.1911,
-   "lon": -106.8175,
-   "score": 79,
-   "rings": 6,
-   "state": "open",
-   "slope": -0.14,
-   "note": "Holiday weeks. Booked eighteen months out.",
-   "year": [
-    66,
-    88,
-    50,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    80
-   ],
-   "photos": [
-    {
-     "url": "/img/aspen/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/582483/carol-highsmiths-colorado-photograph"
-    },
-    {
-     "url": "/img/aspen/1.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305487/free-photo-image-aspen-cc0-cold"
-    },
-    {
-     "url": "/img/aspen/2.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/582472/carol-highsmiths-colorado-photograph"
-    },
-    {
-     "url": "/img/aspen/3.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/433755/free-photo-image-dog-winter-animal"
-    },
-    {
-     "url": "/img/aspen/4.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434477/the-maroon-bells"
-    }
-   ]
-  },
-  {
-   "slug": "dubai",
-   "name": "Dubai",
-   "tier": 1,
-   "lat": 25.2048,
-   "lon": 55.2708,
-   "score": 74,
-   "rings": 6,
-   "state": "open",
-   "slope": -0.04,
-   "note": "Sovereign capital active through the F1 close in Abu Dhabi.",
-   "year": [
-    70,
-    70,
-    62,
-    36,
-    36,
-    36,
-    36,
-    36,
-    36,
-    36,
-    68,
-    74
-   ],
-   "photos": [
-    {
-     "url": "/img/dubai/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3283287/free-photo-image-dubai-skyline-office"
-    },
-    {
-     "url": "/img/dubai/1.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/6025453/photo-image-lights-public-domain-water"
-    },
-    {
-     "url": "/img/dubai/2.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/5959504/free-public-domain-cc0-photo"
-    },
-    {
-     "url": "/img/dubai/3.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/5907022/marina-walk-free-public-domain-cc0-photo"
-    },
-    {
-     "url": "/img/dubai/4.webp",
-     "credit": "Yacine Hary",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=76698987"
     }
    ]
   },
@@ -374,6 +316,128 @@
    ]
   },
   {
+   "slug": "dubai",
+   "name": "Dubai",
+   "tier": 1,
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "score": 73,
+   "rings": 6,
+   "state": "open",
+   "slope": -0.04,
+   "note": "Sovereign capital active through the F1 close in Abu Dhabi.",
+   "year": [
+    70,
+    70,
+    62,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    68,
+    74
+   ],
+   "photos": [
+    {
+     "url": "/img/dubai/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3283287/free-photo-image-dubai-skyline-office"
+    },
+    {
+     "url": "/img/dubai/1.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/6025453/photo-image-lights-public-domain-water"
+    },
+    {
+     "url": "/img/dubai/2.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/5959504/free-public-domain-cc0-photo"
+    },
+    {
+     "url": "/img/dubai/3.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/5907022/marina-walk-free-public-domain-cc0-photo"
+    },
+    {
+     "url": "/img/dubai/4.webp",
+     "credit": "Yacine Hary",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=76698987"
+    }
+   ]
+  },
+  {
+   "slug": "palm-beach",
+   "name": "Palm Beach",
+   "tier": 2,
+   "lat": 26.7056,
+   "lon": -80.0364,
+   "score": 68,
+   "rings": 5,
+   "state": "open",
+   "slope": 0.12,
+   "note": "Holiday residency.",
+   "year": [
+    78,
+    86,
+    90,
+    60,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    60,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/palm-beach/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3092107/free-photo-image-america-breakers-luxury-beachfront-resort"
+    },
+    {
+     "url": "/img/palm-beach/1.webp",
+     "credit": "libraryofcongress",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/6294051/the-breakers-hotel-south-county-road-palm-beach-palm-beach-county"
+    },
+    {
+     "url": "/img/palm-beach/2.webp",
+     "credit": "Michael Kagdis",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=42147898"
+    },
+    {
+     "url": "/img/palm-beach/3.webp",
+     "credit": "Volkan Yuksel",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=26549189"
+    },
+    {
+     "url": "/img/palm-beach/4.webp",
+     "credit": "User:MVASCO",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=84644819"
+    },
+    {
+     "url": "/img/palm-beach/5.webp",
+     "credit": "P. Valdés",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
+    }
+   ]
+  },
+  {
    "slug": "courchevel",
    "name": "Courchevel",
    "tier": 2,
@@ -434,70 +498,6 @@
      "credit": "Jules Rohault de Fleury",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=129508704"
-    }
-   ]
-  },
-  {
-   "slug": "palm-beach",
-   "name": "Palm Beach",
-   "tier": 2,
-   "lat": 26.7056,
-   "lon": -80.0364,
-   "score": 67,
-   "rings": 5,
-   "state": "open",
-   "slope": 0.12,
-   "note": "Holiday residency.",
-   "year": [
-    78,
-    86,
-    90,
-    60,
-    20,
-    20,
-    20,
-    20,
-    20,
-    20,
-    60,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/palm-beach/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3092107/free-photo-image-america-breakers-luxury-beachfront-resort"
-    },
-    {
-     "url": "/img/palm-beach/1.webp",
-     "credit": "libraryofcongress",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/6294051/the-breakers-hotel-south-county-road-palm-beach-palm-beach-county"
-    },
-    {
-     "url": "/img/palm-beach/2.webp",
-     "credit": "Michael Kagdis",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=42147898"
-    },
-    {
-     "url": "/img/palm-beach/3.webp",
-     "credit": "Volkan Yuksel",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=26549189"
-    },
-    {
-     "url": "/img/palm-beach/4.webp",
-     "credit": "User:MVASCO",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=84644819"
-    },
-    {
-     "url": "/img/palm-beach/5.webp",
-     "credit": "P. Valdés",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
     }
    ]
   },
@@ -571,7 +571,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 60,
+   "score": 57,
    "rings": 5,
    "state": "quiet",
    "slope": -0.66,
@@ -626,70 +626,6 @@
      "credit": "Tony Hisgett from Birmingham, UK",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
-    }
-   ]
-  },
-  {
-   "slug": "sun-valley",
-   "name": "Sun Valley",
-   "tier": 2,
-   "lat": 43.6971,
-   "lon": -114.3517,
-   "score": 41,
-   "rings": 4,
-   "state": "quiet",
-   "slope": -0.45,
-   "note": "Holiday residency, no conference.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    98,
-    40,
-    0,
-    0,
-    0,
-    45
-   ],
-   "photos": [
-    {
-     "url": "/img/sun-valley/0.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
-    },
-    {
-     "url": "/img/sun-valley/1.webp",
-     "credit": "Kingmiwok",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
-    },
-    {
-     "url": "/img/sun-valley/2.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
-    },
-    {
-     "url": "/img/sun-valley/3.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
-    },
-    {
-     "url": "/img/sun-valley/4.webp",
-     "credit": "Scott Brenner",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
-    },
-    {
-     "url": "/img/sun-valley/5.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
@@ -763,8 +699,8 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 39,
-   "rings": 3,
+   "score": 40,
+   "rings": 4,
    "state": "flat",
    "slope": 0.32,
    "note": "Luxury. Fashion. The LVMH ecosystem.",
@@ -818,6 +754,70 @@
      "credit": "Barry Lewis",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=27493138"
+    }
+   ]
+  },
+  {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "tier": 2,
+   "lat": 43.6971,
+   "lon": -114.3517,
+   "score": 39,
+   "rings": 3,
+   "state": "quiet",
+   "slope": -0.45,
+   "note": "Holiday residency, no conference.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    98,
+    40,
+    0,
+    0,
+    0,
+    45
+   ],
+   "photos": [
+    {
+     "url": "/img/sun-valley/0.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
+    },
+    {
+     "url": "/img/sun-valley/1.webp",
+     "credit": "Kingmiwok",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
+    },
+    {
+     "url": "/img/sun-valley/2.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
+    },
+    {
+     "url": "/img/sun-valley/3.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
+    },
+    {
+     "url": "/img/sun-valley/4.webp",
+     "credit": "Scott Brenner",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
+    },
+    {
+     "url": "/img/sun-valley/5.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
@@ -1334,6 +1334,70 @@
    ]
   },
   {
+   "slug": "davos",
+   "name": "Davos",
+   "tier": 2,
+   "lat": 46.8027,
+   "lon": 9.836,
+   "score": 12,
+   "rings": 2,
+   "state": "opening",
+   "slope": 0.9,
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "year": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "photos": [
+    {
+     "url": "/img/davos/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
+    },
+    {
+     "url": "/img/davos/1.webp",
+     "credit": "Kabelleger / David Gubler",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
+    },
+    {
+     "url": "/img/davos/2.webp",
+     "credit": "AO Foundation",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
+    },
+    {
+     "url": "/img/davos/3.webp",
+     "credit": "MadGeographer",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
+    },
+    {
+     "url": "/img/davos/4.webp",
+     "credit": "JoachimKohlerBremen",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
+    },
+    {
+     "url": "/img/davos/5.webp",
+     "credit": "snow-world.ch",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
+    }
+   ]
+  },
+  {
    "slug": "tokyo",
    "name": "Tokyo",
    "tier": 2,
@@ -1388,70 +1452,6 @@
      "credit": "rawpixel",
      "license": "CC CC0 1.0",
      "page": "https://www.rawpixel.com/image/5966178/tokyo-skyline-japan"
-    }
-   ]
-  },
-  {
-   "slug": "davos",
-   "name": "Davos",
-   "tier": 2,
-   "lat": 46.8027,
-   "lon": 9.836,
-   "score": 9,
-   "rings": 1,
-   "state": "opening",
-   "slope": 0.9,
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
-   "year": [
-    90,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "photos": [
-    {
-     "url": "/img/davos/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
-    },
-    {
-     "url": "/img/davos/1.webp",
-     "credit": "Kabelleger / David Gubler",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
-    },
-    {
-     "url": "/img/davos/2.webp",
-     "credit": "AO Foundation",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
-    },
-    {
-     "url": "/img/davos/3.webp",
-     "credit": "MadGeographer",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
-    },
-    {
-     "url": "/img/davos/4.webp",
-     "credit": "JoachimKohlerBremen",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
-    },
-    {
-     "url": "/img/davos/5.webp",
-     "credit": "snow-world.ch",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
     }
    ]
   },
