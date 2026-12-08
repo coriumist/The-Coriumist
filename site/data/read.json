@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "cities": [
   {
    "slug": "miami",
@@ -7,7 +7,7 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 93,
+   "score": 92,
    "rings": 7,
    "state": "open",
    "slope": -0.26,
@@ -252,70 +252,6 @@
    ]
   },
   {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
-   "tier": 2,
-   "lat": 24.4539,
-   "lon": 54.3773,
-   "score": 74,
-   "rings": 6,
-   "state": "open",
-   "slope": -0.74,
-   "note": "Season finale. The hospitality suites are the actual event.",
-   "year": [
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    50,
-    88
-   ],
-   "photos": [
-    {
-     "url": "/img/abu-dhabi/0.webp",
-     "credit": "Cesar I. Martins from Jundiai, Brazil",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
-    },
-    {
-     "url": "/img/abu-dhabi/1.webp",
-     "credit": "Anthony Alessio Tralongo",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
-    },
-    {
-     "url": "/img/abu-dhabi/2.webp",
-     "credit": "Planet Labs, Inc.",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
-    },
-    {
-     "url": "/img/abu-dhabi/3.webp",
-     "credit": "JiteshJagadish",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
-    },
-    {
-     "url": "/img/abu-dhabi/4.webp",
-     "credit": "TravelPhotosNL",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
-    },
-    {
-     "url": "/img/abu-dhabi/5.webp",
-     "credit": "Cesar I. Martins",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
-    }
-   ]
-  },
-  {
    "slug": "dubai",
    "name": "Dubai",
    "tier": 1,
@@ -374,12 +310,76 @@
    ]
   },
   {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "tier": 2,
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "score": 71,
+   "rings": 6,
+   "state": "open",
+   "slope": -0.74,
+   "note": "Season finale. The hospitality suites are the actual event.",
+   "year": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    50,
+    88
+   ],
+   "photos": [
+    {
+     "url": "/img/abu-dhabi/0.webp",
+     "credit": "Cesar I. Martins from Jundiai, Brazil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+    },
+    {
+     "url": "/img/abu-dhabi/1.webp",
+     "credit": "Anthony Alessio Tralongo",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+    },
+    {
+     "url": "/img/abu-dhabi/2.webp",
+     "credit": "Planet Labs, Inc.",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+    },
+    {
+     "url": "/img/abu-dhabi/3.webp",
+     "credit": "JiteshJagadish",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
+    },
+    {
+     "url": "/img/abu-dhabi/4.webp",
+     "credit": "TravelPhotosNL",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+    },
+    {
+     "url": "/img/abu-dhabi/5.webp",
+     "credit": "Cesar I. Martins",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
+    }
+   ]
+  },
+  {
    "slug": "palm-beach",
    "name": "Palm Beach",
    "tier": 2,
    "lat": 26.7056,
    "lon": -80.0364,
-   "score": 68,
+   "score": 69,
    "rings": 5,
    "state": "open",
    "slope": 0.12,
@@ -507,7 +507,7 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 65,
+   "score": 66,
    "rings": 5,
    "state": "opening",
    "slope": 0.26,
@@ -571,7 +571,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 53,
+   "score": 51,
    "rings": 4,
    "state": "quiet",
    "slope": -0.66,
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 42,
+   "score": 43,
    "rings": 4,
    "state": "flat",
    "slope": 0.32,
@@ -763,8 +763,8 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 39,
-   "rings": 3,
+   "score": 40,
+   "rings": 4,
    "state": "flat",
    "slope": 0.26,
    "note": "Asset preservation.",
@@ -891,7 +891,7 @@
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 36,
+   "score": 35,
    "rings": 3,
    "state": "quiet",
    "slope": -0.45,
@@ -1211,7 +1211,7 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 17,
+   "score": 20,
    "rings": 2,
    "state": "opening",
    "slope": 0.9,
