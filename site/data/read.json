@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "cities": [
   {
    "slug": "miami",
@@ -7,7 +7,7 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 92,
+   "score": 91,
    "rings": 7,
    "state": "open",
    "slope": -0.26,
@@ -71,7 +71,7 @@
    "tier": 2,
    "lat": 17.9,
    "lon": -62.8333,
-   "score": 89,
+   "score": 90,
    "rings": 7,
    "state": "open",
    "slope": 0.06,
@@ -135,7 +135,7 @@
    "tier": 2,
    "lat": 39.1911,
    "lon": -106.8175,
-   "score": 77,
+   "score": 76,
    "rings": 6,
    "state": "open",
    "slope": -0.14,
@@ -184,70 +184,6 @@
      "credit": "Carol M Highsmith",
      "license": "CC CC0 1.0",
      "page": "https://www.rawpixel.com/image/434477/the-maroon-bells"
-    }
-   ]
-  },
-  {
-   "slug": "gstaad",
-   "name": "Gstaad",
-   "tier": 2,
-   "lat": 46.4725,
-   "lon": 7.2861,
-   "score": 74,
-   "rings": 6,
-   "state": "open",
-   "slope": -0.02,
-   "note": "Holiday weeks. Entry is inherited, not booked.",
-   "year": [
-    72,
-    62,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    74
-   ],
-   "photos": [
-    {
-     "url": "/img/gstaad/0.webp",
-     "credit": "Otto Juchli, Nussbaumen",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=2946769"
-    },
-    {
-     "url": "/img/gstaad/1.webp",
-     "credit": "GstaadTourismus",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=17528605"
-    },
-    {
-     "url": "/img/gstaad/2.webp",
-     "credit": "Samuel Barlow",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=95880446"
-    },
-    {
-     "url": "/img/gstaad/3.webp",
-     "credit": "Kabelleger",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=52453619"
-    },
-    {
-     "url": "/img/gstaad/4.webp",
-     "credit": "Le portfolio de Mr Eric Dubost",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=195967104"
-    },
-    {
-     "url": "/img/gstaad/5.webp",
-     "credit": "Arnaud 25",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=35492005"
     }
    ]
   },
@@ -310,66 +246,66 @@
    ]
   },
   {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
+   "slug": "gstaad",
+   "name": "Gstaad",
    "tier": 2,
-   "lat": 24.4539,
-   "lon": 54.3773,
-   "score": 71,
+   "lat": 46.4725,
+   "lon": 7.2861,
+   "score": 73,
    "rings": 6,
    "state": "open",
-   "slope": -0.74,
-   "note": "Season finale. The hospitality suites are the actual event.",
+   "slope": -0.02,
+   "note": "Holiday weeks. Entry is inherited, not booked.",
    "year": [
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    50,
-    88
+    72,
+    62,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    74
    ],
    "photos": [
     {
-     "url": "/img/abu-dhabi/0.webp",
-     "credit": "Cesar I. Martins from Jundiai, Brazil",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+     "url": "/img/gstaad/0.webp",
+     "credit": "Otto Juchli, Nussbaumen",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=2946769"
     },
     {
-     "url": "/img/abu-dhabi/1.webp",
-     "credit": "Anthony Alessio Tralongo",
+     "url": "/img/gstaad/1.webp",
+     "credit": "GstaadTourismus",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=17528605"
+    },
+    {
+     "url": "/img/gstaad/2.webp",
+     "credit": "Samuel Barlow",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=95880446"
     },
     {
-     "url": "/img/abu-dhabi/2.webp",
-     "credit": "Planet Labs, Inc.",
+     "url": "/img/gstaad/3.webp",
+     "credit": "Kabelleger",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=52453619"
     },
     {
-     "url": "/img/abu-dhabi/3.webp",
-     "credit": "JiteshJagadish",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
-    },
-    {
-     "url": "/img/abu-dhabi/4.webp",
-     "credit": "TravelPhotosNL",
+     "url": "/img/gstaad/4.webp",
+     "credit": "Le portfolio de Mr Eric Dubost",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=195967104"
     },
     {
-     "url": "/img/abu-dhabi/5.webp",
-     "credit": "Cesar I. Martins",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
+     "url": "/img/gstaad/5.webp",
+     "credit": "Arnaud 25",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=35492005"
     }
    ]
   },
@@ -438,12 +374,76 @@
    ]
   },
   {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "tier": 2,
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "score": 69,
+   "rings": 5,
+   "state": "open",
+   "slope": -0.74,
+   "note": "Season finale. The hospitality suites are the actual event.",
+   "year": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    50,
+    88
+   ],
+   "photos": [
+    {
+     "url": "/img/abu-dhabi/0.webp",
+     "credit": "Cesar I. Martins from Jundiai, Brazil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+    },
+    {
+     "url": "/img/abu-dhabi/1.webp",
+     "credit": "Anthony Alessio Tralongo",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+    },
+    {
+     "url": "/img/abu-dhabi/2.webp",
+     "credit": "Planet Labs, Inc.",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+    },
+    {
+     "url": "/img/abu-dhabi/3.webp",
+     "credit": "JiteshJagadish",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
+    },
+    {
+     "url": "/img/abu-dhabi/4.webp",
+     "credit": "TravelPhotosNL",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+    },
+    {
+     "url": "/img/abu-dhabi/5.webp",
+     "credit": "Cesar I. Martins",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
+    }
+   ]
+  },
+  {
    "slug": "courchevel",
    "name": "Courchevel",
    "tier": 2,
    "lat": 45.4154,
    "lon": 6.6345,
-   "score": 68,
+   "score": 69,
    "rings": 5,
    "state": "open",
    "slope": 0.02,
@@ -507,7 +507,7 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 66,
+   "score": 67,
    "rings": 5,
    "state": "opening",
    "slope": 0.26,
@@ -571,7 +571,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 51,
+   "score": 49,
    "rings": 4,
    "state": "quiet",
    "slope": -0.66,
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 43,
+   "score": 44,
    "rings": 4,
    "state": "flat",
    "slope": 0.32,
@@ -690,6 +690,70 @@
      "credit": "Barry Lewis",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=27493138"
+    }
+   ]
+  },
+  {
+   "slug": "zurich",
+   "name": "Zurich",
+   "tier": 1,
+   "lat": 47.3769,
+   "lon": 8.5417,
+   "score": 41,
+   "rings": 4,
+   "state": "flat",
+   "slope": 0.26,
+   "note": "Asset preservation.",
+   "year": [
+    60,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34
+   ],
+   "photos": [
+    {
+     "url": "/img/zurich/0.webp",
+     "credit": "Charlemagne at Dutch Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=1773146"
+    },
+    {
+     "url": "/img/zurich/1.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78876116"
+    },
+    {
+     "url": "/img/zurich/2.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78369277"
+    },
+    {
+     "url": "/img/zurich/3.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=78369276"
+    },
+    {
+     "url": "/img/zurich/4.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=79549328"
+    },
+    {
+     "url": "/img/zurich/5.webp",
+     "credit": "Andrzej Otrębski",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=79509447"
     }
    ]
   },
@@ -758,70 +822,6 @@
    ]
   },
   {
-   "slug": "zurich",
-   "name": "Zurich",
-   "tier": 1,
-   "lat": 47.3769,
-   "lon": 8.5417,
-   "score": 40,
-   "rings": 4,
-   "state": "flat",
-   "slope": 0.26,
-   "note": "Asset preservation.",
-   "year": [
-    60,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34
-   ],
-   "photos": [
-    {
-     "url": "/img/zurich/0.webp",
-     "credit": "Charlemagne at Dutch Wikipedia",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=1773146"
-    },
-    {
-     "url": "/img/zurich/1.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=78876116"
-    },
-    {
-     "url": "/img/zurich/2.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=78369277"
-    },
-    {
-     "url": "/img/zurich/3.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=78369276"
-    },
-    {
-     "url": "/img/zurich/4.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=79549328"
-    },
-    {
-     "url": "/img/zurich/5.webp",
-     "credit": "Andrzej Otrębski",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=79509447"
-    }
-   ]
-  },
-  {
    "slug": "geneva",
    "name": "Geneva",
    "tier": 1,
@@ -882,70 +882,6 @@
      "credit": "Boschtjan",
      "license": "CC BY-SA 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=5673422"
-    }
-   ]
-  },
-  {
-   "slug": "sun-valley",
-   "name": "Sun Valley",
-   "tier": 2,
-   "lat": 43.6971,
-   "lon": -114.3517,
-   "score": 35,
-   "rings": 3,
-   "state": "quiet",
-   "slope": -0.45,
-   "note": "Holiday residency, no conference.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    98,
-    40,
-    0,
-    0,
-    0,
-    45
-   ],
-   "photos": [
-    {
-     "url": "/img/sun-valley/0.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
-    },
-    {
-     "url": "/img/sun-valley/1.webp",
-     "credit": "Kingmiwok",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
-    },
-    {
-     "url": "/img/sun-valley/2.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
-    },
-    {
-     "url": "/img/sun-valley/3.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
-    },
-    {
-     "url": "/img/sun-valley/4.webp",
-     "credit": "Scott Brenner",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
-    },
-    {
-     "url": "/img/sun-valley/5.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
@@ -1142,6 +1078,70 @@
    ]
   },
   {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "tier": 2,
+   "lat": 43.6971,
+   "lon": -114.3517,
+   "score": 33,
+   "rings": 3,
+   "state": "quiet",
+   "slope": -0.45,
+   "note": "Holiday residency, no conference.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    98,
+    40,
+    0,
+    0,
+    0,
+    45
+   ],
+   "photos": [
+    {
+     "url": "/img/sun-valley/0.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
+    },
+    {
+     "url": "/img/sun-valley/1.webp",
+     "credit": "Kingmiwok",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
+    },
+    {
+     "url": "/img/sun-valley/2.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
+    },
+    {
+     "url": "/img/sun-valley/3.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
+    },
+    {
+     "url": "/img/sun-valley/4.webp",
+     "credit": "Scott Brenner",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
+    },
+    {
+     "url": "/img/sun-valley/5.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
+    }
+   ]
+  },
+  {
    "slug": "hong-kong",
    "name": "Hong Kong",
    "tier": 1,
@@ -1211,7 +1211,7 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 20,
+   "score": 23,
    "rings": 2,
    "state": "opening",
    "slope": 0.9,
