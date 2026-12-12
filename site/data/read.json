@@ -1,70 +1,6 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "cities": [
-  {
-   "slug": "miami",
-   "name": "Miami",
-   "tier": 1,
-   "lat": 25.7617,
-   "lon": -80.1918,
-   "score": 90,
-   "rings": 7,
-   "state": "open",
-   "slope": -0.26,
-   "note": "Art Basel week. Miami becomes America's capital for six days.",
-   "year": [
-    72,
-    70,
-    62,
-    34,
-    70,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    98
-   ],
-   "photos": [
-    {
-     "url": "/img/miami/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8052462/photo-image-beach-public-domain-united-states"
-    },
-    {
-     "url": "/img/miami/1.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3094491/free-photo-image-miami-beach-aerial-view"
-    },
-    {
-     "url": "/img/miami/2.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8054938/photo-image-beach-public-domain-united-states"
-    },
-    {
-     "url": "/img/miami/3.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8071365/photo-image-cloud-sky-ocean"
-    },
-    {
-     "url": "/img/miami/4.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8069882/photo-image-beach-public-domain-united-states"
-    },
-    {
-     "url": "/img/miami/5.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8069952/photo-image-cloud-sky-ocean"
-    }
-   ]
-  },
   {
    "slug": "st-barths",
    "name": "St. Barths",
@@ -126,6 +62,70 @@
      "credit": "David Broad",
      "license": "CC BY 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=54354098"
+    }
+   ]
+  },
+  {
+   "slug": "miami",
+   "name": "Miami",
+   "tier": 1,
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "score": 89,
+   "rings": 7,
+   "state": "open",
+   "slope": -0.26,
+   "note": "Art Basel week. Miami becomes America's capital for six days.",
+   "year": [
+    72,
+    70,
+    62,
+    34,
+    70,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    98
+   ],
+   "photos": [
+    {
+     "url": "/img/miami/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8052462/photo-image-beach-public-domain-united-states"
+    },
+    {
+     "url": "/img/miami/1.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3094491/free-photo-image-miami-beach-aerial-view"
+    },
+    {
+     "url": "/img/miami/2.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8054938/photo-image-beach-public-domain-united-states"
+    },
+    {
+     "url": "/img/miami/3.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8071365/photo-image-cloud-sky-ocean"
+    },
+    {
+     "url": "/img/miami/4.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8069882/photo-image-beach-public-domain-united-states"
+    },
+    {
+     "url": "/img/miami/5.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8069952/photo-image-cloud-sky-ocean"
     }
    ]
   },
@@ -374,6 +374,70 @@
    ]
   },
   {
+   "slug": "st-moritz",
+   "name": "St. Moritz",
+   "tier": 2,
+   "lat": 46.4908,
+   "lon": 9.8355,
+   "score": 69,
+   "rings": 5,
+   "state": "opening",
+   "slope": 0.26,
+   "note": "Season opening. Families arrive before the fireworks.",
+   "year": [
+    86,
+    78,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60
+   ],
+   "photos": [
+    {
+     "url": "/img/st-moritz/0.webp",
+     "credit": "Etiaetia1020",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25090291"
+    },
+    {
+     "url": "/img/st-moritz/1.webp",
+     "credit": "Etiaetia1020",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25091244"
+    },
+    {
+     "url": "/img/st-moritz/2.webp",
+     "credit": "Etiaetia1020",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25091301"
+    },
+    {
+     "url": "/img/st-moritz/3.webp",
+     "credit": "Bphstm",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=37139045"
+    },
+    {
+     "url": "/img/st-moritz/4.webp",
+     "credit": "Bphstm",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=37139046"
+    },
+    {
+     "url": "/img/st-moritz/5.webp",
+     "credit": "Kecko from Switzerland (Rheintal SG)",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=37425059"
+    }
+   ]
+  },
+  {
    "slug": "courchevel",
    "name": "Courchevel",
    "tier": 2,
@@ -438,76 +502,12 @@
    ]
   },
   {
-   "slug": "st-moritz",
-   "name": "St. Moritz",
-   "tier": 2,
-   "lat": 46.4908,
-   "lon": 9.8355,
-   "score": 68,
-   "rings": 5,
-   "state": "opening",
-   "slope": 0.26,
-   "note": "Season opening. Families arrive before the fireworks.",
-   "year": [
-    86,
-    78,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    60
-   ],
-   "photos": [
-    {
-     "url": "/img/st-moritz/0.webp",
-     "credit": "Etiaetia1020",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25090291"
-    },
-    {
-     "url": "/img/st-moritz/1.webp",
-     "credit": "Etiaetia1020",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25091244"
-    },
-    {
-     "url": "/img/st-moritz/2.webp",
-     "credit": "Etiaetia1020",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25091301"
-    },
-    {
-     "url": "/img/st-moritz/3.webp",
-     "credit": "Bphstm",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=37139045"
-    },
-    {
-     "url": "/img/st-moritz/4.webp",
-     "credit": "Bphstm",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=37139046"
-    },
-    {
-     "url": "/img/st-moritz/5.webp",
-     "credit": "Kecko from Switzerland (Rheintal SG)",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=37425059"
-    }
-   ]
-  },
-  {
    "slug": "abu-dhabi",
    "name": "Abu Dhabi",
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 64,
+   "score": 62,
    "rings": 5,
    "state": "open",
    "slope": -0.74,
@@ -571,7 +571,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 46,
+   "score": 47,
    "rings": 4,
    "state": "opening",
    "slope": 0.32,
@@ -630,76 +630,12 @@
    ]
   },
   {
-   "slug": "jackson-hole",
-   "name": "Jackson Hole",
-   "tier": 2,
-   "lat": 43.4799,
-   "lon": -110.7624,
-   "score": 45,
-   "rings": 4,
-   "state": "quiet",
-   "slope": -0.66,
-   "note": "Holiday weeks.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    55,
-    80,
-    0,
-    0,
-    0,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/jackson-hole/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
-    },
-    {
-     "url": "/img/jackson-hole/1.webp",
-     "credit": "U.S. Forest Service (source)",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
-    },
-    {
-     "url": "/img/jackson-hole/2.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
-    },
-    {
-     "url": "/img/jackson-hole/3.webp",
-     "credit": "Yunner",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
-    },
-    {
-     "url": "/img/jackson-hole/4.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
-    },
-    {
-     "url": "/img/jackson-hole/5.webp",
-     "credit": "Tony Hisgett from Birmingham, UK",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
-    }
-   ]
-  },
-  {
    "slug": "zurich",
    "name": "Zurich",
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 42,
+   "score": 43,
    "rings": 4,
    "state": "flat",
    "slope": 0.26,
@@ -754,6 +690,70 @@
      "credit": "Andrzej Otrębski",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=79509447"
+    }
+   ]
+  },
+  {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "tier": 2,
+   "lat": 43.4799,
+   "lon": -110.7624,
+   "score": 43,
+   "rings": 4,
+   "state": "quiet",
+   "slope": -0.66,
+   "note": "Holiday weeks.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55,
+    80,
+    0,
+    0,
+    0,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/jackson-hole/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
+    },
+    {
+     "url": "/img/jackson-hole/1.webp",
+     "credit": "U.S. Forest Service (source)",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
+    },
+    {
+     "url": "/img/jackson-hole/2.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
+    },
+    {
+     "url": "/img/jackson-hole/3.webp",
+     "credit": "Yunner",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
+    },
+    {
+     "url": "/img/jackson-hole/4.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
+    },
+    {
+     "url": "/img/jackson-hole/5.webp",
+     "credit": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
     }
    ]
   },
@@ -1142,76 +1142,12 @@
    ]
   },
   {
-   "slug": "sun-valley",
-   "name": "Sun Valley",
-   "tier": 2,
-   "lat": 43.6971,
-   "lon": -114.3517,
-   "score": 30,
-   "rings": 3,
-   "state": "quiet",
-   "slope": -0.45,
-   "note": "Holiday residency, no conference.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    98,
-    40,
-    0,
-    0,
-    0,
-    45
-   ],
-   "photos": [
-    {
-     "url": "/img/sun-valley/0.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
-    },
-    {
-     "url": "/img/sun-valley/1.webp",
-     "credit": "Kingmiwok",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
-    },
-    {
-     "url": "/img/sun-valley/2.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
-    },
-    {
-     "url": "/img/sun-valley/3.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
-    },
-    {
-     "url": "/img/sun-valley/4.webp",
-     "credit": "Scott Brenner",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
-    },
-    {
-     "url": "/img/sun-valley/5.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
-    }
-   ]
-  },
-  {
    "slug": "davos",
    "name": "Davos",
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 29,
+   "score": 32,
    "rings": 3,
    "state": "opening",
    "slope": 0.9,
@@ -1266,6 +1202,70 @@
      "credit": "snow-world.ch",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
+    }
+   ]
+  },
+  {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "tier": 2,
+   "lat": 43.6971,
+   "lon": -114.3517,
+   "score": 29,
+   "rings": 3,
+   "state": "quiet",
+   "slope": -0.45,
+   "note": "Holiday residency, no conference.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    98,
+    40,
+    0,
+    0,
+    0,
+    45
+   ],
+   "photos": [
+    {
+     "url": "/img/sun-valley/0.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
+    },
+    {
+     "url": "/img/sun-valley/1.webp",
+     "credit": "Kingmiwok",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
+    },
+    {
+     "url": "/img/sun-valley/2.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
+    },
+    {
+     "url": "/img/sun-valley/3.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
+    },
+    {
+     "url": "/img/sun-valley/4.webp",
+     "credit": "Scott Brenner",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
+    },
+    {
+     "url": "/img/sun-valley/5.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
