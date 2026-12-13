@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "cities": [
   {
    "slug": "st-barths",
@@ -71,7 +71,7 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 89,
+   "score": 88,
    "rings": 7,
    "state": "open",
    "slope": -0.26,
@@ -188,64 +188,6 @@
    ]
   },
   {
-   "slug": "dubai",
-   "name": "Dubai",
-   "tier": 1,
-   "lat": 25.2048,
-   "lon": 55.2708,
-   "score": 73,
-   "rings": 6,
-   "state": "open",
-   "slope": -0.04,
-   "note": "Sovereign capital active through the F1 close in Abu Dhabi.",
-   "year": [
-    70,
-    70,
-    62,
-    36,
-    36,
-    36,
-    36,
-    36,
-    36,
-    36,
-    68,
-    74
-   ],
-   "photos": [
-    {
-     "url": "/img/dubai/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3283287/free-photo-image-dubai-skyline-office"
-    },
-    {
-     "url": "/img/dubai/1.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/6025453/photo-image-lights-public-domain-water"
-    },
-    {
-     "url": "/img/dubai/2.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/5959504/free-public-domain-cc0-photo"
-    },
-    {
-     "url": "/img/dubai/3.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/5907022/marina-walk-free-public-domain-cc0-photo"
-    },
-    {
-     "url": "/img/dubai/4.webp",
-     "credit": "Yacine Hary",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=76698987"
-    }
-   ]
-  },
-  {
    "slug": "gstaad",
    "name": "Gstaad",
    "tier": 2,
@@ -310,12 +252,70 @@
    ]
   },
   {
+   "slug": "dubai",
+   "name": "Dubai",
+   "tier": 1,
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "score": 72,
+   "rings": 6,
+   "state": "open",
+   "slope": -0.04,
+   "note": "Sovereign capital active through the F1 close in Abu Dhabi.",
+   "year": [
+    70,
+    70,
+    62,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    68,
+    74
+   ],
+   "photos": [
+    {
+     "url": "/img/dubai/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3283287/free-photo-image-dubai-skyline-office"
+    },
+    {
+     "url": "/img/dubai/1.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/6025453/photo-image-lights-public-domain-water"
+    },
+    {
+     "url": "/img/dubai/2.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/5959504/free-public-domain-cc0-photo"
+    },
+    {
+     "url": "/img/dubai/3.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/5907022/marina-walk-free-public-domain-cc0-photo"
+    },
+    {
+     "url": "/img/dubai/4.webp",
+     "credit": "Yacine Hary",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=76698987"
+    }
+   ]
+  },
+  {
    "slug": "palm-beach",
    "name": "Palm Beach",
    "tier": 2,
    "lat": 26.7056,
    "lon": -80.0364,
-   "score": 70,
+   "score": 71,
    "rings": 6,
    "state": "open",
    "slope": 0.12,
@@ -379,8 +379,8 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 69,
-   "rings": 5,
+   "score": 70,
+   "rings": 6,
    "state": "opening",
    "slope": 0.26,
    "note": "Season opening. Families arrive before the fireworks.",
@@ -507,9 +507,9 @@
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 62,
+   "score": 59,
    "rings": 5,
-   "state": "open",
+   "state": "quiet",
    "slope": -0.74,
    "note": "Season finale. The hospitality suites are the actual event.",
    "year": [
@@ -571,7 +571,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 47,
+   "score": 48,
    "rings": 4,
    "state": "opening",
    "slope": 0.32,
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 43,
+   "score": 44,
    "rings": 4,
    "state": "flat",
    "slope": 0.26,
@@ -690,70 +690,6 @@
      "credit": "Andrzej Otrębski",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=79509447"
-    }
-   ]
-  },
-  {
-   "slug": "jackson-hole",
-   "name": "Jackson Hole",
-   "tier": 2,
-   "lat": 43.4799,
-   "lon": -110.7624,
-   "score": 43,
-   "rings": 4,
-   "state": "quiet",
-   "slope": -0.66,
-   "note": "Holiday weeks.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    55,
-    80,
-    0,
-    0,
-    0,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/jackson-hole/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
-    },
-    {
-     "url": "/img/jackson-hole/1.webp",
-     "credit": "U.S. Forest Service (source)",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
-    },
-    {
-     "url": "/img/jackson-hole/2.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
-    },
-    {
-     "url": "/img/jackson-hole/3.webp",
-     "credit": "Yunner",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
-    },
-    {
-     "url": "/img/jackson-hole/4.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
-    },
-    {
-     "url": "/img/jackson-hole/5.webp",
-     "credit": "Tony Hisgett from Birmingham, UK",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
     }
    ]
   },
@@ -822,6 +758,70 @@
    ]
   },
   {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "tier": 2,
+   "lat": 43.4799,
+   "lon": -110.7624,
+   "score": 40,
+   "rings": 4,
+   "state": "quiet",
+   "slope": -0.66,
+   "note": "Holiday weeks.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55,
+    80,
+    0,
+    0,
+    0,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/jackson-hole/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
+    },
+    {
+     "url": "/img/jackson-hole/1.webp",
+     "credit": "U.S. Forest Service (source)",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
+    },
+    {
+     "url": "/img/jackson-hole/2.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
+    },
+    {
+     "url": "/img/jackson-hole/3.webp",
+     "credit": "Yunner",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
+    },
+    {
+     "url": "/img/jackson-hole/4.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
+    },
+    {
+     "url": "/img/jackson-hole/5.webp",
+     "credit": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
+    }
+   ]
+  },
+  {
    "slug": "geneva",
    "name": "Geneva",
    "tier": 1,
@@ -882,6 +882,70 @@
      "credit": "Boschtjan",
      "license": "CC BY-SA 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=5673422"
+    }
+   ]
+  },
+  {
+   "slug": "davos",
+   "name": "Davos",
+   "tier": 2,
+   "lat": 46.8027,
+   "lon": 9.836,
+   "score": 35,
+   "rings": 3,
+   "state": "opening",
+   "slope": 0.9,
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "year": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "photos": [
+    {
+     "url": "/img/davos/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
+    },
+    {
+     "url": "/img/davos/1.webp",
+     "credit": "Kabelleger / David Gubler",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
+    },
+    {
+     "url": "/img/davos/2.webp",
+     "credit": "AO Foundation",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
+    },
+    {
+     "url": "/img/davos/3.webp",
+     "credit": "MadGeographer",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
+    },
+    {
+     "url": "/img/davos/4.webp",
+     "credit": "JoachimKohlerBremen",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
+    },
+    {
+     "url": "/img/davos/5.webp",
+     "credit": "snow-world.ch",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
     }
    ]
   },
@@ -1142,76 +1206,12 @@
    ]
   },
   {
-   "slug": "davos",
-   "name": "Davos",
-   "tier": 2,
-   "lat": 46.8027,
-   "lon": 9.836,
-   "score": 32,
-   "rings": 3,
-   "state": "opening",
-   "slope": 0.9,
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
-   "year": [
-    90,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "photos": [
-    {
-     "url": "/img/davos/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
-    },
-    {
-     "url": "/img/davos/1.webp",
-     "credit": "Kabelleger / David Gubler",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
-    },
-    {
-     "url": "/img/davos/2.webp",
-     "credit": "AO Foundation",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
-    },
-    {
-     "url": "/img/davos/3.webp",
-     "credit": "MadGeographer",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
-    },
-    {
-     "url": "/img/davos/4.webp",
-     "credit": "JoachimKohlerBremen",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
-    },
-    {
-     "url": "/img/davos/5.webp",
-     "credit": "snow-world.ch",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
-    }
-   ]
-  },
-  {
    "slug": "sun-valley",
    "name": "Sun Valley",
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 29,
+   "score": 28,
    "rings": 3,
    "state": "quiet",
    "slope": -0.45,
@@ -2546,6 +2546,14 @@
  ],
  "wire": [
   {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "state": "quiet",
+   "was": "open",
+   "note": "Season finale. The hospitality suites are the actual event.",
+   "date": "2026-12-13"
+  },
+  {
    "slug": "paris",
    "name": "Paris",
    "state": "opening",
@@ -2632,14 +2640,6 @@
    "was": "opening",
    "note": "The most closed guest list in the Alps.",
    "date": "2026-11-26"
-  },
-  {
-   "slug": "aspen",
-   "name": "Aspen",
-   "state": "open",
-   "was": "opening",
-   "note": "American capital migrates. Snow replaces yachts.",
-   "date": "2026-11-24"
   }
  ],
  "rooms": {
