@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "cities": [
   {
    "slug": "st-barths",
@@ -71,7 +71,7 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 86,
+   "score": 85,
    "rings": 7,
    "state": "open",
    "slope": -0.26,
@@ -130,12 +130,76 @@
    ]
   },
   {
+   "slug": "st-moritz",
+   "name": "St. Moritz",
+   "tier": 2,
+   "lat": 46.4908,
+   "lon": 9.8355,
+   "score": 73,
+   "rings": 6,
+   "state": "opening",
+   "slope": 0.26,
+   "note": "Season opening. Families arrive before the fireworks.",
+   "year": [
+    86,
+    78,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60
+   ],
+   "photos": [
+    {
+     "url": "/img/st-moritz/0.webp",
+     "credit": "Etiaetia1020",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25090291"
+    },
+    {
+     "url": "/img/st-moritz/1.webp",
+     "credit": "Etiaetia1020",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25091244"
+    },
+    {
+     "url": "/img/st-moritz/2.webp",
+     "credit": "Etiaetia1020",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25091301"
+    },
+    {
+     "url": "/img/st-moritz/3.webp",
+     "credit": "Bphstm",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=37139045"
+    },
+    {
+     "url": "/img/st-moritz/4.webp",
+     "credit": "Bphstm",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=37139046"
+    },
+    {
+     "url": "/img/st-moritz/5.webp",
+     "credit": "Kecko from Switzerland (Rheintal SG)",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=37425059"
+    }
+   ]
+  },
+  {
    "slug": "aspen",
    "name": "Aspen",
    "tier": 2,
    "lat": 39.1911,
    "lon": -106.8175,
-   "score": 74,
+   "score": 73,
    "rings": 6,
    "state": "open",
    "slope": -0.14,
@@ -310,76 +374,12 @@
    ]
   },
   {
-   "slug": "st-moritz",
-   "name": "St. Moritz",
-   "tier": 2,
-   "lat": 46.4908,
-   "lon": 9.8355,
-   "score": 72,
-   "rings": 6,
-   "state": "opening",
-   "slope": 0.26,
-   "note": "Season opening. Families arrive before the fireworks.",
-   "year": [
-    86,
-    78,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    60
-   ],
-   "photos": [
-    {
-     "url": "/img/st-moritz/0.webp",
-     "credit": "Etiaetia1020",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25090291"
-    },
-    {
-     "url": "/img/st-moritz/1.webp",
-     "credit": "Etiaetia1020",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25091244"
-    },
-    {
-     "url": "/img/st-moritz/2.webp",
-     "credit": "Etiaetia1020",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25091301"
-    },
-    {
-     "url": "/img/st-moritz/3.webp",
-     "credit": "Bphstm",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=37139045"
-    },
-    {
-     "url": "/img/st-moritz/4.webp",
-     "credit": "Bphstm",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=37139046"
-    },
-    {
-     "url": "/img/st-moritz/5.webp",
-     "credit": "Kecko from Switzerland (Rheintal SG)",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=37425059"
-    }
-   ]
-  },
-  {
    "slug": "palm-beach",
    "name": "Palm Beach",
    "tier": 2,
    "lat": 26.7056,
    "lon": -80.0364,
-   "score": 71,
+   "score": 72,
    "rings": 6,
    "state": "open",
    "slope": 0.12,
@@ -507,8 +507,8 @@
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 55,
-   "rings": 5,
+   "score": 52,
+   "rings": 4,
    "state": "quiet",
    "slope": -0.74,
    "note": "Season finale. The hospitality suites are the actual event.",
@@ -571,7 +571,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 50,
+   "score": 51,
    "rings": 4,
    "state": "opening",
    "slope": 0.32,
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 46,
+   "score": 47,
    "rings": 4,
    "state": "opening",
    "slope": 0.26,
@@ -699,7 +699,7 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 41,
+   "score": 44,
    "rings": 4,
    "state": "opening",
    "slope": 0.9,
@@ -882,70 +882,6 @@
      "credit": "Boschtjan",
      "license": "CC BY-SA 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=5673422"
-    }
-   ]
-  },
-  {
-   "slug": "jackson-hole",
-   "name": "Jackson Hole",
-   "tier": 2,
-   "lat": 43.4799,
-   "lon": -110.7624,
-   "score": 36,
-   "rings": 3,
-   "state": "quiet",
-   "slope": -0.66,
-   "note": "Holiday weeks.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    55,
-    80,
-    0,
-    0,
-    0,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/jackson-hole/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
-    },
-    {
-     "url": "/img/jackson-hole/1.webp",
-     "credit": "U.S. Forest Service (source)",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
-    },
-    {
-     "url": "/img/jackson-hole/2.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
-    },
-    {
-     "url": "/img/jackson-hole/3.webp",
-     "credit": "Yunner",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
-    },
-    {
-     "url": "/img/jackson-hole/4.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
-    },
-    {
-     "url": "/img/jackson-hole/5.webp",
-     "credit": "Tony Hisgett from Birmingham, UK",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
     }
    ]
   },
@@ -1142,6 +1078,70 @@
    ]
   },
   {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "tier": 2,
+   "lat": 43.4799,
+   "lon": -110.7624,
+   "score": 34,
+   "rings": 3,
+   "state": "quiet",
+   "slope": -0.66,
+   "note": "Holiday weeks.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55,
+    80,
+    0,
+    0,
+    0,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/jackson-hole/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
+    },
+    {
+     "url": "/img/jackson-hole/1.webp",
+     "credit": "U.S. Forest Service (source)",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
+    },
+    {
+     "url": "/img/jackson-hole/2.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
+    },
+    {
+     "url": "/img/jackson-hole/3.webp",
+     "credit": "Yunner",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
+    },
+    {
+     "url": "/img/jackson-hole/4.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
+    },
+    {
+     "url": "/img/jackson-hole/5.webp",
+     "credit": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
+    }
+   ]
+  },
+  {
    "slug": "hong-kong",
    "name": "Hong Kong",
    "tier": 1,
@@ -1211,8 +1211,8 @@
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 25,
-   "rings": 3,
+   "score": 23,
+   "rings": 2,
    "state": "quiet",
    "slope": -0.45,
    "note": "Holiday residency, no conference.",
