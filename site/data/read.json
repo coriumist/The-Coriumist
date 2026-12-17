@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "cities": [
   {
    "slug": "st-barths",
@@ -73,7 +73,7 @@
    "lon": -80.1918,
    "score": 85,
    "rings": 7,
-   "state": "open",
+   "state": "closing",
    "slope": -0.26,
    "note": "Art Basel week. Miami becomes America's capital for six days.",
    "year": [
@@ -137,7 +137,7 @@
    "lon": 9.8355,
    "score": 73,
    "rings": 6,
-   "state": "opening",
+   "state": "open",
    "slope": 0.26,
    "note": "Season opening. Families arrive before the fireworks.",
    "year": [
@@ -502,76 +502,12 @@
    ]
   },
   {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
-   "tier": 2,
-   "lat": 24.4539,
-   "lon": 54.3773,
-   "score": 52,
-   "rings": 4,
-   "state": "quiet",
-   "slope": -0.74,
-   "note": "Season finale. The hospitality suites are the actual event.",
-   "year": [
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    50,
-    88
-   ],
-   "photos": [
-    {
-     "url": "/img/abu-dhabi/0.webp",
-     "credit": "Cesar I. Martins from Jundiai, Brazil",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
-    },
-    {
-     "url": "/img/abu-dhabi/1.webp",
-     "credit": "Anthony Alessio Tralongo",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
-    },
-    {
-     "url": "/img/abu-dhabi/2.webp",
-     "credit": "Planet Labs, Inc.",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
-    },
-    {
-     "url": "/img/abu-dhabi/3.webp",
-     "credit": "JiteshJagadish",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
-    },
-    {
-     "url": "/img/abu-dhabi/4.webp",
-     "credit": "TravelPhotosNL",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
-    },
-    {
-     "url": "/img/abu-dhabi/5.webp",
-     "credit": "Cesar I. Martins",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
-    }
-   ]
-  },
-  {
    "slug": "paris",
    "name": "Paris",
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 51,
+   "score": 53,
    "rings": 4,
    "state": "opening",
    "slope": 0.32,
@@ -626,6 +562,70 @@
      "credit": "Barry Lewis",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=27493138"
+    }
+   ]
+  },
+  {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "tier": 2,
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "score": 50,
+   "rings": 4,
+   "state": "quiet",
+   "slope": -0.74,
+   "note": "Season finale. The hospitality suites are the actual event.",
+   "year": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    50,
+    88
+   ],
+   "photos": [
+    {
+     "url": "/img/abu-dhabi/0.webp",
+     "credit": "Cesar I. Martins from Jundiai, Brazil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+    },
+    {
+     "url": "/img/abu-dhabi/1.webp",
+     "credit": "Anthony Alessio Tralongo",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+    },
+    {
+     "url": "/img/abu-dhabi/2.webp",
+     "credit": "Planet Labs, Inc.",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+    },
+    {
+     "url": "/img/abu-dhabi/3.webp",
+     "credit": "JiteshJagadish",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
+    },
+    {
+     "url": "/img/abu-dhabi/4.webp",
+     "credit": "TravelPhotosNL",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+    },
+    {
+     "url": "/img/abu-dhabi/5.webp",
+     "credit": "Cesar I. Martins",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
     }
    ]
   },
@@ -699,7 +699,7 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 44,
+   "score": 46,
    "rings": 4,
    "state": "opening",
    "slope": 0.9,
@@ -1078,70 +1078,6 @@
    ]
   },
   {
-   "slug": "jackson-hole",
-   "name": "Jackson Hole",
-   "tier": 2,
-   "lat": 43.4799,
-   "lon": -110.7624,
-   "score": 34,
-   "rings": 3,
-   "state": "quiet",
-   "slope": -0.66,
-   "note": "Holiday weeks.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    55,
-    80,
-    0,
-    0,
-    0,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/jackson-hole/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
-    },
-    {
-     "url": "/img/jackson-hole/1.webp",
-     "credit": "U.S. Forest Service (source)",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
-    },
-    {
-     "url": "/img/jackson-hole/2.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
-    },
-    {
-     "url": "/img/jackson-hole/3.webp",
-     "credit": "Yunner",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
-    },
-    {
-     "url": "/img/jackson-hole/4.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
-    },
-    {
-     "url": "/img/jackson-hole/5.webp",
-     "credit": "Tony Hisgett from Birmingham, UK",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
-    }
-   ]
-  },
-  {
    "slug": "hong-kong",
    "name": "Hong Kong",
    "tier": 1,
@@ -1206,12 +1142,76 @@
    ]
   },
   {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "tier": 2,
+   "lat": 43.4799,
+   "lon": -110.7624,
+   "score": 32,
+   "rings": 3,
+   "state": "quiet",
+   "slope": -0.66,
+   "note": "Holiday weeks.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55,
+    80,
+    0,
+    0,
+    0,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/jackson-hole/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
+    },
+    {
+     "url": "/img/jackson-hole/1.webp",
+     "credit": "U.S. Forest Service (source)",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
+    },
+    {
+     "url": "/img/jackson-hole/2.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
+    },
+    {
+     "url": "/img/jackson-hole/3.webp",
+     "credit": "Yunner",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
+    },
+    {
+     "url": "/img/jackson-hole/4.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
+    },
+    {
+     "url": "/img/jackson-hole/5.webp",
+     "credit": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
+    }
+   ]
+  },
+  {
    "slug": "sun-valley",
    "name": "Sun Valley",
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 23,
+   "score": 22,
    "rings": 2,
    "state": "quiet",
    "slope": -0.45,
@@ -2546,6 +2546,22 @@
  ],
  "wire": [
   {
+   "slug": "miami",
+   "name": "Miami",
+   "state": "closing",
+   "was": "open",
+   "note": "Art Basel week. Miami becomes America's capital for six days.",
+   "date": "2026-12-17"
+  },
+  {
+   "slug": "st-moritz",
+   "name": "St. Moritz",
+   "state": "open",
+   "was": "opening",
+   "note": "Season opening. Families arrive before the fireworks.",
+   "date": "2026-12-17"
+  },
+  {
    "slug": "zurich",
    "name": "Zurich",
    "state": "opening",
@@ -2624,22 +2640,6 @@
    "was": "dispersing",
    "note": "The American paddock stop that turned into a capital week.",
    "date": "2026-12-02"
-  },
-  {
-   "slug": "las-vegas",
-   "name": "Las Vegas",
-   "state": "dispersing",
-   "was": "quiet",
-   "note": "The newest stop and the most heavily brokered.",
-   "date": "2026-12-02"
-  },
-  {
-   "slug": "courchevel",
-   "name": "Courchevel",
-   "state": "open",
-   "was": "opening",
-   "note": "The altiport is the guest list.",
-   "date": "2026-11-28"
   }
  ],
  "rooms": {
