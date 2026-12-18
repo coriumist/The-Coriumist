@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "cities": [
   {
    "slug": "st-barths",
@@ -71,8 +71,8 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 85,
-   "rings": 7,
+   "score": 84,
+   "rings": 6,
    "state": "closing",
    "slope": -0.26,
    "note": "Art Basel week. Miami becomes America's capital for six days.",
@@ -135,7 +135,7 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 73,
+   "score": 74,
    "rings": 6,
    "state": "open",
    "slope": 0.26,
@@ -194,60 +194,66 @@
    ]
   },
   {
-   "slug": "aspen",
-   "name": "Aspen",
+   "slug": "palm-beach",
+   "name": "Palm Beach",
    "tier": 2,
-   "lat": 39.1911,
-   "lon": -106.8175,
+   "lat": 26.7056,
+   "lon": -80.0364,
    "score": 73,
    "rings": 6,
    "state": "open",
-   "slope": -0.14,
-   "note": "Holiday weeks. Booked eighteen months out.",
+   "slope": 0.12,
+   "note": "Holiday residency.",
    "year": [
-    66,
-    88,
-    50,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    80
+    78,
+    86,
+    90,
+    60,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    60,
+    66
    ],
    "photos": [
     {
-     "url": "/img/aspen/0.webp",
+     "url": "/img/palm-beach/0.webp",
      "credit": "Carol M Highsmith",
      "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/582483/carol-highsmiths-colorado-photograph"
+     "page": "https://www.rawpixel.com/image/3092107/free-photo-image-america-breakers-luxury-beachfront-resort"
     },
     {
-     "url": "/img/aspen/1.webp",
-     "credit": "rawpixel",
+     "url": "/img/palm-beach/1.webp",
+     "credit": "libraryofcongress",
      "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305487/free-photo-image-aspen-cc0-cold"
+     "page": "https://www.rawpixel.com/image/6294051/the-breakers-hotel-south-county-road-palm-beach-palm-beach-county"
     },
     {
-     "url": "/img/aspen/2.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/582472/carol-highsmiths-colorado-photograph"
+     "url": "/img/palm-beach/2.webp",
+     "credit": "Michael Kagdis",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=42147898"
     },
     {
-     "url": "/img/aspen/3.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/433755/free-photo-image-dog-winter-animal"
+     "url": "/img/palm-beach/3.webp",
+     "credit": "Volkan Yuksel",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=26549189"
     },
     {
-     "url": "/img/aspen/4.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434477/the-maroon-bells"
+     "url": "/img/palm-beach/4.webp",
+     "credit": "User:MVASCO",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=84644819"
+    },
+    {
+     "url": "/img/palm-beach/5.webp",
+     "credit": "P. Valdés",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
     }
    ]
   },
@@ -374,66 +380,60 @@
    ]
   },
   {
-   "slug": "palm-beach",
-   "name": "Palm Beach",
+   "slug": "aspen",
+   "name": "Aspen",
    "tier": 2,
-   "lat": 26.7056,
-   "lon": -80.0364,
+   "lat": 39.1911,
+   "lon": -106.8175,
    "score": 72,
    "rings": 6,
    "state": "open",
-   "slope": 0.12,
-   "note": "Holiday residency.",
+   "slope": -0.14,
+   "note": "Holiday weeks. Booked eighteen months out.",
    "year": [
-    78,
-    86,
-    90,
-    60,
-    20,
-    20,
-    20,
-    20,
-    20,
-    20,
-    60,
-    66
+    66,
+    88,
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    80
    ],
    "photos": [
     {
-     "url": "/img/palm-beach/0.webp",
+     "url": "/img/aspen/0.webp",
      "credit": "Carol M Highsmith",
      "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3092107/free-photo-image-america-breakers-luxury-beachfront-resort"
+     "page": "https://www.rawpixel.com/image/582483/carol-highsmiths-colorado-photograph"
     },
     {
-     "url": "/img/palm-beach/1.webp",
-     "credit": "libraryofcongress",
+     "url": "/img/aspen/1.webp",
+     "credit": "rawpixel",
      "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/6294051/the-breakers-hotel-south-county-road-palm-beach-palm-beach-county"
+     "page": "https://www.rawpixel.com/image/3305487/free-photo-image-aspen-cc0-cold"
     },
     {
-     "url": "/img/palm-beach/2.webp",
-     "credit": "Michael Kagdis",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=42147898"
+     "url": "/img/aspen/2.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/582472/carol-highsmiths-colorado-photograph"
     },
     {
-     "url": "/img/palm-beach/3.webp",
-     "credit": "Volkan Yuksel",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=26549189"
+     "url": "/img/aspen/3.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/433755/free-photo-image-dog-winter-animal"
     },
     {
-     "url": "/img/palm-beach/4.webp",
-     "credit": "User:MVASCO",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=84644819"
-    },
-    {
-     "url": "/img/palm-beach/5.webp",
-     "credit": "P. Valdés",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
+     "url": "/img/aspen/4.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434477/the-maroon-bells"
     }
    ]
   },
@@ -507,7 +507,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 53,
+   "score": 54,
    "rings": 4,
    "state": "opening",
    "slope": 0.32,
@@ -566,66 +566,66 @@
    ]
   },
   {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
+   "slug": "davos",
+   "name": "Davos",
    "tier": 2,
-   "lat": 24.4539,
-   "lon": 54.3773,
-   "score": 50,
+   "lat": 46.8027,
+   "lon": 9.836,
+   "score": 49,
    "rings": 4,
-   "state": "quiet",
-   "slope": -0.74,
-   "note": "Season finale. The hospitality suites are the actual event.",
+   "state": "opening",
+   "slope": 0.9,
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
    "year": [
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    50,
-    88
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ],
    "photos": [
     {
-     "url": "/img/abu-dhabi/0.webp",
-     "credit": "Cesar I. Martins from Jundiai, Brazil",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+     "url": "/img/davos/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
     },
     {
-     "url": "/img/abu-dhabi/1.webp",
-     "credit": "Anthony Alessio Tralongo",
+     "url": "/img/davos/1.webp",
+     "credit": "Kabelleger / David Gubler",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
     },
     {
-     "url": "/img/abu-dhabi/2.webp",
-     "credit": "Planet Labs, Inc.",
+     "url": "/img/davos/2.webp",
+     "credit": "AO Foundation",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
+    },
+    {
+     "url": "/img/davos/3.webp",
+     "credit": "MadGeographer",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
+    },
+    {
+     "url": "/img/davos/4.webp",
+     "credit": "JoachimKohlerBremen",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
     },
     {
-     "url": "/img/abu-dhabi/3.webp",
-     "credit": "JiteshJagadish",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
-    },
-    {
-     "url": "/img/abu-dhabi/4.webp",
-     "credit": "TravelPhotosNL",
+     "url": "/img/davos/5.webp",
+     "credit": "snow-world.ch",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
-    },
-    {
-     "url": "/img/abu-dhabi/5.webp",
-     "credit": "Cesar I. Martins",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
     }
    ]
   },
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 47,
+   "score": 48,
    "rings": 4,
    "state": "opening",
    "slope": 0.26,
@@ -694,66 +694,66 @@
    ]
   },
   {
-   "slug": "davos",
-   "name": "Davos",
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
    "tier": 2,
-   "lat": 46.8027,
-   "lon": 9.836,
-   "score": 46,
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "score": 47,
    "rings": 4,
-   "state": "opening",
-   "slope": 0.9,
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "state": "quiet",
+   "slope": -0.74,
+   "note": "Season finale. The hospitality suites are the actual event.",
    "year": [
-    90,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    50,
+    88
    ],
    "photos": [
     {
-     "url": "/img/davos/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
+     "url": "/img/abu-dhabi/0.webp",
+     "credit": "Cesar I. Martins from Jundiai, Brazil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
     },
     {
-     "url": "/img/davos/1.webp",
-     "credit": "Kabelleger / David Gubler",
+     "url": "/img/abu-dhabi/1.webp",
+     "credit": "Anthony Alessio Tralongo",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
     },
     {
-     "url": "/img/davos/2.webp",
-     "credit": "AO Foundation",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
-    },
-    {
-     "url": "/img/davos/3.webp",
-     "credit": "MadGeographer",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
-    },
-    {
-     "url": "/img/davos/4.webp",
-     "credit": "JoachimKohlerBremen",
+     "url": "/img/abu-dhabi/2.webp",
+     "credit": "Planet Labs, Inc.",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
     },
     {
-     "url": "/img/davos/5.webp",
-     "credit": "snow-world.ch",
+     "url": "/img/abu-dhabi/3.webp",
+     "credit": "JiteshJagadish",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
+    },
+    {
+     "url": "/img/abu-dhabi/4.webp",
+     "credit": "TravelPhotosNL",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+    },
+    {
+     "url": "/img/abu-dhabi/5.webp",
+     "credit": "Cesar I. Martins",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
     }
    ]
   },
@@ -1147,7 +1147,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 32,
+   "score": 30,
    "rings": 3,
    "state": "quiet",
    "slope": -0.66,
@@ -1211,7 +1211,7 @@
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 22,
+   "score": 20,
    "rings": 2,
    "state": "quiet",
    "slope": -0.45,
