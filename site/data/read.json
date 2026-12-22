@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "cities": [
   {
    "slug": "st-barths",
@@ -71,7 +71,7 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 81,
+   "score": 80,
    "rings": 6,
    "state": "closing",
    "slope": -0.26,
@@ -135,7 +135,7 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 77,
+   "score": 78,
    "rings": 6,
    "state": "open",
    "slope": 0.26,
@@ -507,9 +507,9 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 58,
+   "score": 61,
    "rings": 5,
-   "state": "opening",
+   "state": "open",
    "slope": 0.9,
    "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
    "year": [
@@ -571,7 +571,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 57,
+   "score": 58,
    "rings": 5,
    "state": "opening",
    "slope": 0.32,
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 51,
+   "score": 52,
    "rings": 4,
    "state": "opening",
    "slope": 0.26,
@@ -763,8 +763,8 @@
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 40,
-   "rings": 4,
+   "score": 38,
+   "rings": 3,
    "state": "quiet",
    "slope": -0.74,
    "note": "Season finale. The hospitality suites are the actual event.",
@@ -1147,7 +1147,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 23,
+   "score": 21,
    "rings": 2,
    "state": "quiet",
    "slope": -0.66,
@@ -1270,70 +1270,6 @@
    ]
   },
   {
-   "slug": "sun-valley",
-   "name": "Sun Valley",
-   "tier": 2,
-   "lat": 43.6971,
-   "lon": -114.3517,
-   "score": 16,
-   "rings": 2,
-   "state": "quiet",
-   "slope": -0.45,
-   "note": "Holiday residency, no conference.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    98,
-    40,
-    0,
-    0,
-    0,
-    45
-   ],
-   "photos": [
-    {
-     "url": "/img/sun-valley/0.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
-    },
-    {
-     "url": "/img/sun-valley/1.webp",
-     "credit": "Kingmiwok",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
-    },
-    {
-     "url": "/img/sun-valley/2.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
-    },
-    {
-     "url": "/img/sun-valley/3.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
-    },
-    {
-     "url": "/img/sun-valley/4.webp",
-     "credit": "Scott Brenner",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
-    },
-    {
-     "url": "/img/sun-valley/5.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
-    }
-   ]
-  },
-  {
    "slug": "milan",
    "name": "Milan",
    "tier": 2,
@@ -1394,6 +1330,70 @@
      "credit": "Jean-Christophe BENOIST",
      "license": "CC BY 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=16155540"
+    }
+   ]
+  },
+  {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "tier": 2,
+   "lat": 43.6971,
+   "lon": -114.3517,
+   "score": 15,
+   "rings": 2,
+   "state": "quiet",
+   "slope": -0.45,
+   "note": "Holiday residency, no conference.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    98,
+    40,
+    0,
+    0,
+    0,
+    45
+   ],
+   "photos": [
+    {
+     "url": "/img/sun-valley/0.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
+    },
+    {
+     "url": "/img/sun-valley/1.webp",
+     "credit": "Kingmiwok",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
+    },
+    {
+     "url": "/img/sun-valley/2.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
+    },
+    {
+     "url": "/img/sun-valley/3.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
+    },
+    {
+     "url": "/img/sun-valley/4.webp",
+     "credit": "Scott Brenner",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
+    },
+    {
+     "url": "/img/sun-valley/5.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
@@ -2546,6 +2546,14 @@
  ],
  "wire": [
   {
+   "slug": "davos",
+   "name": "Davos",
+   "state": "open",
+   "was": "opening",
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "date": "2026-12-22"
+  },
+  {
    "slug": "miami",
    "name": "Miami",
    "state": "closing",
@@ -2623,14 +2631,6 @@
    "state": "dispersing",
    "was": "flat",
    "note": "Markets. Hedge funds. Media. Auctions.",
-   "date": "2026-12-02"
-  },
-  {
-   "slug": "davos",
-   "name": "Davos",
-   "state": "opening",
-   "was": "quiet",
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
    "date": "2026-12-02"
   },
   {
