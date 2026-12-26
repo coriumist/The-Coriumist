@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "cities": [
   {
    "slug": "st-barths",
@@ -71,7 +71,7 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 80,
+   "score": 81,
    "rings": 6,
    "state": "open",
    "slope": 0.26,
@@ -135,7 +135,7 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 78,
+   "score": 77,
    "rings": 6,
    "state": "closing",
    "slope": -0.26,
@@ -199,7 +199,7 @@
    "tier": 2,
    "lat": 26.7056,
    "lon": -80.0364,
-   "score": 75,
+   "score": 76,
    "rings": 6,
    "state": "open",
    "slope": 0.12,
@@ -254,6 +254,70 @@
      "credit": "P. Valdés",
      "license": "CC BY 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=20407301"
+    }
+   ]
+  },
+  {
+   "slug": "davos",
+   "name": "Davos",
+   "tier": 2,
+   "lat": 46.8027,
+   "lon": 9.836,
+   "score": 73,
+   "rings": 6,
+   "state": "open",
+   "slope": 0.9,
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "year": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "photos": [
+    {
+     "url": "/img/davos/0.webp",
+     "credit": "rawpixel",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
+    },
+    {
+     "url": "/img/davos/1.webp",
+     "credit": "Kabelleger / David Gubler",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
+    },
+    {
+     "url": "/img/davos/2.webp",
+     "credit": "AO Foundation",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
+    },
+    {
+     "url": "/img/davos/3.webp",
+     "credit": "MadGeographer",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
+    },
+    {
+     "url": "/img/davos/4.webp",
+     "credit": "JoachimKohlerBremen",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
+    },
+    {
+     "url": "/img/davos/5.webp",
+     "credit": "snow-world.ch",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
     }
    ]
   },
@@ -376,70 +440,6 @@
      "credit": "Yacine Hary",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=76698987"
-    }
-   ]
-  },
-  {
-   "slug": "davos",
-   "name": "Davos",
-   "tier": 2,
-   "lat": 46.8027,
-   "lon": 9.836,
-   "score": 70,
-   "rings": 6,
-   "state": "open",
-   "slope": 0.9,
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
-   "year": [
-    90,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "photos": [
-    {
-     "url": "/img/davos/0.webp",
-     "credit": "rawpixel",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
-    },
-    {
-     "url": "/img/davos/1.webp",
-     "credit": "Kabelleger / David Gubler",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
-    },
-    {
-     "url": "/img/davos/2.webp",
-     "credit": "AO Foundation",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
-    },
-    {
-     "url": "/img/davos/3.webp",
-     "credit": "MadGeographer",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
-    },
-    {
-     "url": "/img/davos/4.webp",
-     "credit": "JoachimKohlerBremen",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
-    },
-    {
-     "url": "/img/davos/5.webp",
-     "credit": "snow-world.ch",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
     }
    ]
   },
@@ -571,7 +571,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 61,
+   "score": 62,
    "rings": 5,
    "state": "open",
    "slope": 0.32,
@@ -635,8 +635,8 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 54,
-   "rings": 4,
+   "score": 55,
+   "rings": 5,
    "state": "opening",
    "slope": 0.26,
    "note": "Asset preservation.",
@@ -1083,7 +1083,7 @@
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 31,
+   "score": 28,
    "rings": 3,
    "state": "quiet",
    "slope": -0.74,
@@ -1275,7 +1275,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 15,
+   "score": 13,
    "rings": 2,
    "state": "quiet",
    "slope": -0.66,
@@ -1397,7 +1397,7 @@
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 10,
+   "score": 9,
    "rings": 1,
    "state": "quiet",
    "slope": -0.45,
