@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "cities": [
   {
    "slug": "st-barths",
@@ -71,7 +71,7 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 82,
+   "score": 83,
    "rings": 6,
    "state": "open",
    "slope": 0.26,
@@ -130,66 +130,66 @@
    ]
   },
   {
-   "slug": "miami",
-   "name": "Miami",
-   "tier": 1,
-   "lat": 25.7617,
-   "lon": -80.1918,
-   "score": 76,
+   "slug": "davos",
+   "name": "Davos",
+   "tier": 2,
+   "lat": 46.8027,
+   "lon": 9.836,
+   "score": 78,
    "rings": 6,
-   "state": "closing",
-   "slope": -0.26,
-   "note": "Art Basel week. Miami becomes America's capital for six days.",
+   "state": "open",
+   "slope": 0.9,
+   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
    "year": [
-    72,
-    70,
-    62,
-    34,
-    70,
-    34,
-    34,
-    34,
-    34,
-    34,
-    34,
-    98
+    90,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ],
    "photos": [
     {
-     "url": "/img/miami/0.webp",
-     "credit": "Carol M Highsmith",
+     "url": "/img/davos/0.webp",
+     "credit": "rawpixel",
      "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8052462/photo-image-beach-public-domain-united-states"
+     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
     },
     {
-     "url": "/img/miami/1.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3094491/free-photo-image-miami-beach-aerial-view"
+     "url": "/img/davos/1.webp",
+     "credit": "Kabelleger / David Gubler",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
     },
     {
-     "url": "/img/miami/2.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8054938/photo-image-beach-public-domain-united-states"
+     "url": "/img/davos/2.webp",
+     "credit": "AO Foundation",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
     },
     {
-     "url": "/img/miami/3.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8071365/photo-image-cloud-sky-ocean"
+     "url": "/img/davos/3.webp",
+     "credit": "MadGeographer",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
     },
     {
-     "url": "/img/miami/4.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8069882/photo-image-beach-public-domain-united-states"
+     "url": "/img/davos/4.webp",
+     "credit": "JoachimKohlerBremen",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
     },
     {
-     "url": "/img/miami/5.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/8069952/photo-image-cloud-sky-ocean"
+     "url": "/img/davos/5.webp",
+     "credit": "snow-world.ch",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
     }
    ]
   },
@@ -258,66 +258,66 @@
    ]
   },
   {
-   "slug": "davos",
-   "name": "Davos",
-   "tier": 2,
-   "lat": 46.8027,
-   "lon": 9.836,
+   "slug": "miami",
+   "name": "Miami",
+   "tier": 1,
+   "lat": 25.7617,
+   "lon": -80.1918,
    "score": 75,
    "rings": 6,
-   "state": "open",
-   "slope": 0.9,
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "state": "closing",
+   "slope": -0.26,
+   "note": "Art Basel week. Miami becomes America's capital for six days.",
    "year": [
-    90,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    72,
+    70,
+    62,
+    34,
+    70,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    98
    ],
    "photos": [
     {
-     "url": "/img/davos/0.webp",
-     "credit": "rawpixel",
+     "url": "/img/miami/0.webp",
+     "credit": "Carol M Highsmith",
      "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/3305631/free-photo-image-sport-winter-nature-people"
+     "page": "https://www.rawpixel.com/image/8052462/photo-image-beach-public-domain-united-states"
     },
     {
-     "url": "/img/davos/1.webp",
-     "credit": "Kabelleger / David Gubler",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=107794545"
+     "url": "/img/miami/1.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/3094491/free-photo-image-miami-beach-aerial-view"
     },
     {
-     "url": "/img/davos/2.webp",
-     "credit": "AO Foundation",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=25665126"
+     "url": "/img/miami/2.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8054938/photo-image-beach-public-domain-united-states"
     },
     {
-     "url": "/img/davos/3.webp",
-     "credit": "MadGeographer",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=5872735"
+     "url": "/img/miami/3.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8071365/photo-image-cloud-sky-ocean"
     },
     {
-     "url": "/img/davos/4.webp",
-     "credit": "JoachimKohlerBremen",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=71826924"
+     "url": "/img/miami/4.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8069882/photo-image-beach-public-domain-united-states"
     },
     {
-     "url": "/img/davos/5.webp",
-     "credit": "snow-world.ch",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=117448085"
+     "url": "/img/miami/5.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/8069952/photo-image-cloud-sky-ocean"
     }
    ]
   },
@@ -571,7 +571,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 63,
+   "score": 64,
    "rings": 5,
    "state": "open",
    "slope": 0.32,
@@ -635,7 +635,7 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 56,
+   "score": 57,
    "rings": 5,
    "state": "opening",
    "slope": 0.26,
@@ -1083,8 +1083,8 @@
    "tier": 2,
    "lat": 24.4539,
    "lon": 54.3773,
-   "score": 26,
-   "rings": 3,
+   "score": 24,
+   "rings": 2,
    "state": "quiet",
    "slope": -0.74,
    "note": "Season finale. The hospitality suites are the actual event.",
@@ -1333,7 +1333,7 @@
    "tier": 2,
    "lat": 43.4799,
    "lon": -110.7624,
-   "score": 11,
+   "score": 9,
    "rings": 1,
    "state": "quiet",
    "slope": -0.66,
@@ -1397,7 +1397,7 @@
    "tier": 2,
    "lat": 43.6971,
    "lon": -114.3517,
-   "score": 7,
+   "score": 6,
    "rings": 1,
    "state": "quiet",
    "slope": -0.45,
