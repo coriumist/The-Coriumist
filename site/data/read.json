@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "cities": [
   {
    "slug": "st-barths",
@@ -10,8 +10,8 @@
    "score": 94,
    "rings": 7,
    "state": "open",
-   "slope": 0.06,
-   "note": "Arrivals begin the 26th. The harbour fills in four days.",
+   "slope": -0.59,
+   "note": "Nobody discusses work. Everyone discusses who is buying what.",
    "year": [
     94,
     35,
@@ -71,11 +71,11 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 87,
+   "score": 90,
    "rings": 7,
    "state": "open",
-   "slope": 0.9,
-   "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
+   "slope": -0.9,
+   "note": "The conference occurs between elevators.",
    "year": [
     90,
     0,
@@ -135,11 +135,11 @@
    "tier": 2,
    "lat": 46.4908,
    "lon": 9.8355,
-   "score": 85,
+   "score": 86,
    "rings": 7,
    "state": "open",
-   "slope": 0.26,
-   "note": "Season opening. Families arrive before the fireworks.",
+   "slope": -0.08,
+   "note": "The transition week. Snow polo and the lounges behind it.",
    "year": [
     86,
     78,
@@ -202,8 +202,8 @@
    "score": 78,
    "rings": 6,
    "state": "open",
-   "slope": 0.12,
-   "note": "Holiday residency.",
+   "slope": 0.08,
+   "note": "Season underway. Old industrial wealth and the political donor class.",
    "year": [
     78,
     86,
@@ -263,11 +263,11 @@
    "tier": 1,
    "lat": 25.7617,
    "lon": -80.1918,
-   "score": 73,
+   "score": 72,
    "rings": 6,
-   "state": "closing",
-   "slope": -0.26,
-   "note": "Art Basel week. Miami becomes America's capital for six days.",
+   "state": "open",
+   "slope": -0.02,
+   "note": "Winter headquarters fully staffed. Northeast capital has landed.",
    "year": [
     72,
     70,
@@ -330,8 +330,8 @@
    "score": 72,
    "rings": 6,
    "state": "open",
-   "slope": -0.02,
-   "note": "Holiday weeks. Entry is inherited, not booked.",
+   "slope": -0.1,
+   "note": "New Year residency. Chalets held in families for generations.",
    "year": [
     72,
     62,
@@ -394,8 +394,8 @@
    "score": 70,
    "rings": 6,
    "state": "open",
-   "slope": -0.04,
-   "note": "Sovereign capital active through the F1 close in Abu Dhabi.",
+   "slope": 0.0,
+   "note": "Peak season. Family offices operating at full weight.",
    "year": [
     70,
     70,
@@ -452,8 +452,8 @@
    "score": 70,
    "rings": 6,
    "state": "open",
-   "slope": 0.02,
-   "note": "Season opening.",
+   "slope": -0.04,
+   "note": "Orthodox Christmas through mid-January. A distinct arrival pattern.",
    "year": [
     70,
     66,
@@ -513,11 +513,11 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 67,
+   "score": 68,
    "rings": 5,
    "state": "open",
-   "slope": 0.32,
-   "note": "Luxury. Fashion. The LVMH ecosystem.",
+   "slope": -0.32,
+   "note": "Couture. The smallest rooms of the fashion year.",
    "year": [
     68,
     36,
@@ -579,9 +579,9 @@
    "lon": -106.8175,
    "score": 66,
    "rings": 5,
-   "state": "open",
-   "slope": -0.14,
-   "note": "Holiday weeks. Booked eighteen months out.",
+   "state": "opening",
+   "slope": 0.22,
+   "note": "New Year density holds through the second week.",
    "year": [
     66,
     88,
@@ -635,11 +635,11 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 59,
+   "score": 60,
    "rings": 5,
-   "state": "opening",
-   "slope": 0.26,
-   "note": "Asset preservation.",
+   "state": "open",
+   "slope": -0.26,
+   "note": "Davos staging. Every arrival lands here first.",
    "year": [
     60,
     34,
@@ -765,7 +765,7 @@
    "lon": 6.1432,
    "score": 36,
    "rings": 3,
-   "state": "dispersing",
+   "state": "flat",
    "slope": 0.0,
    "note": "Banking. Commodities. Diplomacy.",
    "year": [
@@ -893,7 +893,7 @@
    "lon": -74.006,
    "score": 34,
    "rings": 3,
-   "state": "dispersing",
+   "state": "flat",
    "slope": 0.0,
    "note": "Markets. Hedge funds. Media. Auctions.",
    "year": [
@@ -1085,8 +1085,8 @@
    "lon": -118.2437,
    "score": 16,
    "rings": 2,
-   "state": "quiet",
-   "slope": 0.0,
+   "state": "opening",
+   "slope": 0.58,
    "note": "The satellite dinners matter more than the panels.",
    "year": [
     16,
@@ -1142,70 +1142,6 @@
    ]
   },
   {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
-   "tier": 2,
-   "lat": 24.4539,
-   "lon": 54.3773,
-   "score": 16,
-   "rings": 2,
-   "state": "quiet",
-   "slope": -0.74,
-   "note": "Season finale. The hospitality suites are the actual event.",
-   "year": [
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    14,
-    50,
-    88
-   ],
-   "photos": [
-    {
-     "url": "/img/abu-dhabi/0.webp",
-     "credit": "Cesar I. Martins from Jundiai, Brazil",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
-    },
-    {
-     "url": "/img/abu-dhabi/1.webp",
-     "credit": "Anthony Alessio Tralongo",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
-    },
-    {
-     "url": "/img/abu-dhabi/2.webp",
-     "credit": "Planet Labs, Inc.",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
-    },
-    {
-     "url": "/img/abu-dhabi/3.webp",
-     "credit": "JiteshJagadish",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
-    },
-    {
-     "url": "/img/abu-dhabi/4.webp",
-     "credit": "TravelPhotosNL",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
-    },
-    {
-     "url": "/img/abu-dhabi/5.webp",
-     "credit": "Cesar I. Martins",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
-    }
-   ]
-  },
-  {
    "slug": "milan",
    "name": "Milan",
    "tier": 2,
@@ -1213,8 +1149,8 @@
    "lon": 9.19,
    "score": 16,
    "rings": 2,
-   "state": "quiet",
-   "slope": 0.0,
+   "state": "opening",
+   "slope": 0.5,
    "note": "Fashion, design, and the industrial families behind both.",
    "year": [
     16,
@@ -1266,6 +1202,70 @@
      "credit": "Jean-Christophe BENOIST",
      "license": "CC BY 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=16155540"
+    }
+   ]
+  },
+  {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "tier": 2,
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "score": 14,
+   "rings": 2,
+   "state": "dispersing",
+   "slope": 0.0,
+   "note": "Formula 1 closes. Sovereign capital opens.",
+   "year": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    50,
+    88
+   ],
+   "photos": [
+    {
+     "url": "/img/abu-dhabi/0.webp",
+     "credit": "Cesar I. Martins from Jundiai, Brazil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=64171224"
+    },
+    {
+     "url": "/img/abu-dhabi/1.webp",
+     "credit": "Anthony Alessio Tralongo",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=110172274"
+    },
+    {
+     "url": "/img/abu-dhabi/2.webp",
+     "credit": "Planet Labs, Inc.",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=77063890"
+    },
+    {
+     "url": "/img/abu-dhabi/3.webp",
+     "credit": "JiteshJagadish",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12075238"
+    },
+    {
+     "url": "/img/abu-dhabi/4.webp",
+     "credit": "TravelPhotosNL",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151995611"
+    },
+    {
+     "url": "/img/abu-dhabi/5.webp",
+     "credit": "Cesar I. Martins",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=45759527"
     }
    ]
   },
@@ -1324,134 +1324,6 @@
      "credit": "rawpixel",
      "license": "CC CC0 1.0",
      "page": "https://www.rawpixel.com/image/5966178/tokyo-skyline-japan"
-    }
-   ]
-  },
-  {
-   "slug": "jackson-hole",
-   "name": "Jackson Hole",
-   "tier": 2,
-   "lat": 43.4799,
-   "lon": -110.7624,
-   "score": 2,
-   "rings": 1,
-   "state": "quiet",
-   "slope": -0.66,
-   "note": "Holiday weeks.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    55,
-    80,
-    0,
-    0,
-    0,
-    66
-   ],
-   "photos": [
-    {
-     "url": "/img/jackson-hole/0.webp",
-     "credit": "Carol M Highsmith",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
-    },
-    {
-     "url": "/img/jackson-hole/1.webp",
-     "credit": "U.S. Forest Service (source)",
-     "license": "CC CC0 1.0",
-     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
-    },
-    {
-     "url": "/img/jackson-hole/2.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
-    },
-    {
-     "url": "/img/jackson-hole/3.webp",
-     "credit": "Yunner",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
-    },
-    {
-     "url": "/img/jackson-hole/4.webp",
-     "credit": "Michael Gäbler",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
-    },
-    {
-     "url": "/img/jackson-hole/5.webp",
-     "credit": "Tony Hisgett from Birmingham, UK",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
-    }
-   ]
-  },
-  {
-   "slug": "sun-valley",
-   "name": "Sun Valley",
-   "tier": 2,
-   "lat": 43.6971,
-   "lon": -114.3517,
-   "score": 1,
-   "rings": 1,
-   "state": "quiet",
-   "slope": -0.45,
-   "note": "Holiday residency, no conference.",
-   "year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    98,
-    40,
-    0,
-    0,
-    0,
-    45
-   ],
-   "photos": [
-    {
-     "url": "/img/sun-valley/0.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
-    },
-    {
-     "url": "/img/sun-valley/1.webp",
-     "credit": "Kingmiwok",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
-    },
-    {
-     "url": "/img/sun-valley/2.webp",
-     "credit": "Rickmouser45",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
-    },
-    {
-     "url": "/img/sun-valley/3.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
-    },
-    {
-     "url": "/img/sun-valley/4.webp",
-     "credit": "Scott Brenner",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
-    },
-    {
-     "url": "/img/sun-valley/5.webp",
-     "credit": "Sharon Hahn Darlin",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
@@ -1516,6 +1388,70 @@
      "credit": "Joseph Plotz",
      "license": "CC BY 3.0",
      "page": "https://commons.wikimedia.org/w/index.php?curid=7814495"
+    }
+   ]
+  },
+  {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "tier": 2,
+   "lat": 43.6971,
+   "lon": -114.3517,
+   "score": 0,
+   "rings": 1,
+   "state": "quiet",
+   "slope": 0,
+   "note": "Probably the highest concentration of billionaire decision-makers on Earth.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    98,
+    40,
+    0,
+    0,
+    0,
+    45
+   ],
+   "photos": [
+    {
+     "url": "/img/sun-valley/0.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216458"
+    },
+    {
+     "url": "/img/sun-valley/1.webp",
+     "credit": "Kingmiwok",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=82475047"
+    },
+    {
+     "url": "/img/sun-valley/2.webp",
+     "credit": "Rickmouser45",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=93216637"
+    },
+    {
+     "url": "/img/sun-valley/3.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137880"
+    },
+    {
+     "url": "/img/sun-valley/4.webp",
+     "credit": "Scott Brenner",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=178215849"
+    },
+    {
+     "url": "/img/sun-valley/5.webp",
+     "credit": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=151137878"
     }
    ]
   },
@@ -1968,6 +1904,70 @@
    ]
   },
   {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "tier": 2,
+   "lat": 43.4799,
+   "lon": -110.7624,
+   "score": 0,
+   "rings": 1,
+   "state": "dispersing",
+   "slope": 0,
+   "note": "Two different crowds, one valley.",
+   "year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55,
+    80,
+    0,
+    0,
+    0,
+    66
+   ],
+   "photos": [
+    {
+     "url": "/img/jackson-hole/0.webp",
+     "credit": "Carol M Highsmith",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/434478/free-photo-image-carol-highsmith-elk-snow-fish"
+    },
+    {
+     "url": "/img/jackson-hole/1.webp",
+     "credit": "U.S. Forest Service (source)",
+     "license": "CC CC0 1.0",
+     "page": "https://www.rawpixel.com/image/4033050/photo-image-background-forest-nature"
+    },
+    {
+     "url": "/img/jackson-hole/2.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8807982"
+    },
+    {
+     "url": "/img/jackson-hole/3.webp",
+     "credit": "Yunner",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=15423460"
+    },
+    {
+     "url": "/img/jackson-hole/4.webp",
+     "credit": "Michael Gäbler",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=8794037"
+    },
+    {
+     "url": "/img/jackson-hole/5.webp",
+     "credit": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=27317651"
+    }
+   ]
+  },
+  {
    "slug": "nantucket",
    "name": "Nantucket",
    "tier": 2,
@@ -2295,7 +2295,7 @@
    "lon": -115.1398,
    "score": 0,
    "rings": 1,
-   "state": "dispersing",
+   "state": "quiet",
    "slope": 0,
    "note": "The newest stop and the most heavily brokered.",
    "year": [
@@ -2546,6 +2546,86 @@
  ],
  "wire": [
   {
+   "slug": "miami",
+   "name": "Miami",
+   "state": "open",
+   "was": "closing",
+   "note": "Winter headquarters fully staffed. Northeast capital has landed.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "aspen",
+   "name": "Aspen",
+   "state": "opening",
+   "was": "open",
+   "note": "New Year density holds through the second week.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "zurich",
+   "name": "Zurich",
+   "state": "open",
+   "was": "opening",
+   "note": "Davos staging. Every arrival lands here first.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "geneva",
+   "name": "Geneva",
+   "state": "flat",
+   "was": "dispersing",
+   "note": "Banking. Commodities. Diplomacy.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "new-york",
+   "name": "New York",
+   "state": "flat",
+   "was": "dispersing",
+   "note": "Markets. Hedge funds. Media. Auctions.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "los-angeles",
+   "name": "Los Angeles",
+   "state": "opening",
+   "was": "quiet",
+   "note": "The satellite dinners matter more than the panels.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "milan",
+   "name": "Milan",
+   "state": "opening",
+   "was": "quiet",
+   "note": "Fashion, design, and the industrial families behind both.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "state": "dispersing",
+   "was": "quiet",
+   "note": "Formula 1 closes. Sovereign capital opens.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "state": "dispersing",
+   "was": "quiet",
+   "note": "Two different crowds, one valley.",
+   "date": "2027-01-01"
+  },
+  {
+   "slug": "las-vegas",
+   "name": "Las Vegas",
+   "state": "quiet",
+   "was": "dispersing",
+   "note": "The newest stop and the most heavily brokered.",
+   "date": "2027-01-01"
+  },
+  {
    "slug": "paris",
    "name": "Paris",
    "state": "open",
@@ -2560,86 +2640,6 @@
    "was": "opening",
    "note": "Public: the Forum. Private: every hotel lobby and suite in the valley.",
    "date": "2026-12-22"
-  },
-  {
-   "slug": "miami",
-   "name": "Miami",
-   "state": "closing",
-   "was": "open",
-   "note": "Art Basel week. Miami becomes America's capital for six days.",
-   "date": "2026-12-17"
-  },
-  {
-   "slug": "st-moritz",
-   "name": "St. Moritz",
-   "state": "open",
-   "was": "opening",
-   "note": "Season opening. Families arrive before the fireworks.",
-   "date": "2026-12-17"
-  },
-  {
-   "slug": "zurich",
-   "name": "Zurich",
-   "state": "opening",
-   "was": "flat",
-   "note": "Asset preservation.",
-   "date": "2026-12-15"
-  },
-  {
-   "slug": "abu-dhabi",
-   "name": "Abu Dhabi",
-   "state": "quiet",
-   "was": "open",
-   "note": "Season finale. The hospitality suites are the actual event.",
-   "date": "2026-12-13"
-  },
-  {
-   "slug": "jackson-hole",
-   "name": "Jackson Hole",
-   "state": "quiet",
-   "was": "open",
-   "note": "Holiday weeks.",
-   "date": "2026-12-04"
-  },
-  {
-   "slug": "sun-valley",
-   "name": "Sun Valley",
-   "state": "quiet",
-   "was": "opening",
-   "note": "Holiday residency, no conference.",
-   "date": "2026-12-02"
-  },
-  {
-   "slug": "geneva",
-   "name": "Geneva",
-   "state": "dispersing",
-   "was": "flat",
-   "note": "Banking. Commodities. Diplomacy.",
-   "date": "2026-12-02"
-  },
-  {
-   "slug": "london",
-   "name": "London",
-   "state": "flat",
-   "was": "dispersing",
-   "note": "Global finance. Old wealth. Sovereign capital.",
-   "date": "2026-12-02"
-  },
-  {
-   "slug": "new-york",
-   "name": "New York",
-   "state": "dispersing",
-   "was": "flat",
-   "note": "Markets. Hedge funds. Media. Auctions.",
-   "date": "2026-12-02"
-  },
-  {
-   "slug": "austin",
-   "name": "Austin",
-   "state": "quiet",
-   "was": "dispersing",
-   "note": "The American paddock stop that turned into a capital week.",
-   "date": "2026-12-02"
   }
  ],
  "rooms": {
