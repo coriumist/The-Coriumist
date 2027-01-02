@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "cities": [
   {
    "slug": "st-barths",
@@ -7,7 +7,7 @@
    "tier": 2,
    "lat": 17.9,
    "lon": -62.8333,
-   "score": 94,
+   "score": 92,
    "rings": 7,
    "state": "open",
    "slope": -0.59,
@@ -71,7 +71,7 @@
    "tier": 2,
    "lat": 46.8027,
    "lon": 9.836,
-   "score": 90,
+   "score": 87,
    "rings": 7,
    "state": "open",
    "slope": -0.9,
@@ -513,7 +513,7 @@
    "tier": 1,
    "lat": 48.8566,
    "lon": 2.3522,
-   "score": 68,
+   "score": 67,
    "rings": 5,
    "state": "open",
    "slope": -0.32,
@@ -577,7 +577,7 @@
    "tier": 2,
    "lat": 39.1911,
    "lon": -106.8175,
-   "score": 66,
+   "score": 67,
    "rings": 5,
    "state": "opening",
    "slope": 0.22,
@@ -635,9 +635,9 @@
    "tier": 1,
    "lat": 47.3769,
    "lon": 8.5417,
-   "score": 60,
+   "score": 59,
    "rings": 5,
-   "state": "open",
+   "state": "quiet",
    "slope": -0.26,
    "note": "Davos staging. Every arrival lands here first.",
    "year": [
@@ -1083,7 +1083,7 @@
    "tier": 2,
    "lat": 34.0522,
    "lon": -118.2437,
-   "score": 16,
+   "score": 18,
    "rings": 2,
    "state": "opening",
    "slope": 0.58,
@@ -1147,7 +1147,7 @@
    "tier": 2,
    "lat": 45.4642,
    "lon": 9.19,
-   "score": 16,
+   "score": 18,
    "rings": 2,
    "state": "opening",
    "slope": 0.5,
@@ -2546,6 +2546,14 @@
  ],
  "wire": [
   {
+   "slug": "zurich",
+   "name": "Zurich",
+   "state": "quiet",
+   "was": "open",
+   "note": "Davos staging. Every arrival lands here first.",
+   "date": "2027-01-02"
+  },
+  {
    "slug": "miami",
    "name": "Miami",
    "state": "open",
@@ -2559,14 +2567,6 @@
    "state": "opening",
    "was": "open",
    "note": "New Year density holds through the second week.",
-   "date": "2027-01-01"
-  },
-  {
-   "slug": "zurich",
-   "name": "Zurich",
-   "state": "open",
-   "was": "opening",
-   "note": "Davos staging. Every arrival lands here first.",
    "date": "2027-01-01"
   },
   {
